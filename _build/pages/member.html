@@ -1,0 +1,84 @@
+<!--@HEADER-->
+<main id="main">
+  <section class="hero hero-sm">
+    <div class="wrap">
+      <p class="eyebrow">MEMBER PORTAL · 會員</p>
+      <h1 data-i18n="mb.hero.title">회원 포털</h1>
+      <p class="hero-lead" data-i18n="mb.hero.lead">철저한 회원제로 내 사주·질문·부적 신청·VIP 면담 내역을 보관합니다.</p>
+    </div>
+  </section>
+
+  <div class="band band-tight">
+    <div class="wrap">
+      <div class="note-box" data-i18n="mb.demoNote">※ 현재 시범 운영 단계로, 회원 정보는 이 브라우저(localStorage)에만 저장되며 서버로 전송되지 않습니다. 실서버 인증(Supabase/Firebase) 전환 가능한 구조입니다.</div>
+
+      <!-- 비로그인 -->
+      <div id="authArea" class="auth-grid">
+        <div class="card card-gold-top">
+          <div class="section-head"><span class="section-num" aria-hidden="true">🔑</span><h2 data-i18n="mb.login.title">회원 로그인</h2></div>
+          <form id="loginForm" novalidate>
+            <div class="field" style="margin-bottom:10px"><label for="loginEmail" data-i18n="mb.email">이메일</label><input type="email" id="loginEmail" autocomplete="email" placeholder="you@example.com"></div>
+            <div class="field" style="margin-bottom:10px"><label for="loginPw" data-i18n="mb.pw">비밀번호</label><input type="password" id="loginPw" autocomplete="current-password"></div>
+            <button type="submit" class="btn btn-gold btn-block btn-lg" data-i18n="mb.loginBtn">로그인</button>
+            <p class="form-msg" id="loginMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="card">
+          <div class="section-head"><span class="section-num" aria-hidden="true">✍️</span><h2 data-i18n="mb.signup.title">회원가입</h2></div>
+          <form id="signupForm" novalidate>
+            <div class="form-grid">
+              <div class="field"><label for="suName" data-i18n="mb.name">이름</label><input type="text" id="suName" maxlength="30" placeholder="이름" data-i18n-placeholder="mb.namePh"></div>
+              <div class="field"><label for="suPhone" data-i18n="mb.phone">연락처 (선택)</label><input type="tel" id="suPhone" maxlength="20" placeholder="010-0000-0000" data-i18n-placeholder="mb.phonePh"></div>
+              <div class="field span-2"><label for="suEmail" data-i18n="mb.email">이메일</label><input type="email" id="suEmail" autocomplete="email" placeholder="you@example.com"></div>
+              <div class="field"><label for="suPw" data-i18n="mb.pw">비밀번호</label><input type="password" id="suPw" autocomplete="new-password" placeholder="4자 이상"></div>
+              <div class="field"><label for="suPw2" data-i18n="mb.pw2">비밀번호 확인</label><input type="password" id="suPw2" autocomplete="new-password"></div>
+              <div class="field span-2">
+                <label class="check-row" for="suAgree"><input type="checkbox" id="suAgree"><span><span data-i18n="mb.agree">개인정보 수집·이용 및 이용약관에 동의합니다 (필수)</span> — <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">개인정보처리방침</a> · <a href="terms.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">이용약관</a></span></label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-navy btn-block btn-lg" style="margin-top:12px" data-i18n="mb.signupBtn">회원가입하고 시작하기</button>
+            <p class="form-msg" id="signupMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- 로그인 후 -->
+      <div id="memberPortal" hidden>
+        <div class="card card-navy" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px">
+          <div>
+            <h2 style="font-family:var(--serif);margin:0 0 4px;color:#fff"><span id="pfName">회원</span><span data-i18n="mb.welcome">님, 반갑습니다.</span></h2>
+            <p style="margin:0;color:#c3cde0;font-size:13px"><span id="pfEmail"></span> · <span id="pfPhone"></span> · 가입일 <span id="pfSince"></span></p>
+          </div>
+          <div class="btn-row" style="margin:0">
+            <a class="btn btn-ghost btn-sm" href="reading.html">사주 보러 가기</a>
+            <a class="btn btn-ghost btn-sm" href="consultation.html">VIP 면담</a>
+            <button type="button" class="btn btn-gold btn-sm" id="logoutBtn" data-i18n="mb.logout">로그아웃</button>
+          </div>
+        </div>
+
+        <div class="card" id="saju" style="margin-top:16px">
+          <div class="section-head"><span class="section-num" aria-hidden="true">☯</span><h2 data-i18n="mb.tab.saju">내 사주 보관함</h2></div>
+          <div id="sajuList"></div>
+        </div>
+
+        <div class="card" id="questions" style="margin-top:16px">
+          <div class="section-head"><span class="section-num" aria-hidden="true">?</span><h2 data-i18n="mb.tab.questions">내 질문·답변</h2></div>
+          <div id="qList"></div>
+        </div>
+
+        <div class="card" id="talismans" style="margin-top:16px">
+          <div class="section-head"><span class="section-num" aria-hidden="true">符</span><h2 data-i18n="mb.tab.talismans">내 부적 신청</h2></div>
+          <div id="tlList"></div>
+        </div>
+
+        <div class="card" id="consult" style="margin-top:16px">
+          <div class="section-head"><span class="section-num" aria-hidden="true">VIP</span><h2 data-i18n="mb.tab.consult">내 VIP 면담</h2></div>
+          <div id="csList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<!--@FOOTER-->
+<!--@PRINTMARK-->
+<!--@SCRIPTS-->

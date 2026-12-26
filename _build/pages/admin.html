@@ -1,0 +1,38 @@
+<!--@HEADER-->
+<main id="main">
+  <section class="hero hero-sm">
+    <div class="wrap">
+      <p class="eyebrow">ADMIN · 원장님 확인용</p>
+      <h1>관리자 — 지율 (知律)</h1>
+      <p class="hero-lead">조회 이력 · 전환점 알림 대상자 · 일일 알림 신청자 · 자유 질문 · 부적 신청 · VIP 면담 브리핑 · 결제 확인 요청을 한 화면에서 보고 CSV로 내려받습니다.</p>
+    </div>
+  </section>
+
+  <div class="band band-tight">
+    <div class="wrap">
+      <div class="warn-box">
+        <b>시범(localStorage) 모드 안내</b> — 정적 GitHub Pages 환경이므로 이 화면에는 <b>이 브라우저에 저장된 데이터만</b> 표시됩니다. 실서버 DB(Supabase/Firebase) 연동 시 모든 고객의 기록이 이 화면으로 모이고 관리자 인증이 필요합니다. 개인정보는 업무 목적 외 사용·외부 제공하지 마세요.
+      </div>
+
+      <div class="admin-stats" id="adminStats"></div>
+
+      <div class="btn-row no-print" style="margin-bottom:16px">
+        <button type="button" class="btn btn-navy btn-sm" id="reloadBtn">🔄 새로고침</button>
+        <button type="button" class="btn btn-outline btn-sm" id="printAdminBtn">🖨 인쇄 / PDF 저장</button>
+        <button type="button" class="btn btn-outline btn-sm" id="clearAllReadingsBtn">조회 기록·알림 동의 전체 초기화</button>
+      </div>
+
+      <section class="admin-sec" id="secConsult"></section>
+      <section class="admin-sec" id="secReadings"></section>
+      <section class="admin-sec" id="secAlerts"></section>
+      <section class="admin-sec" id="secDailyAlerts"></section>
+      <section class="admin-sec" id="secQuestions"></section>
+      <section class="admin-sec" id="secTalismans"></section>
+      <section class="admin-sec" id="secClaims"></section>
+      <section class="admin-sec" id="secUsers"></section>
+    </div>
+  </div>
+</main>
+<!--@FOOTER-->
+<!--@PRINTMARK-->
+<!--@SCRIPTS-->

@@ -1,0 +1,28 @@
+    /* 1. 계산 근거 */
+    var starsHtml = '<div class="kv"><b>일간</b><span>' + D.title + ' · ' + r.strength.label + ' (' + r.strength.ratio + '%)</span></div>' +
+      '<div class="kv"><b>관련 십신</b><span>' + T.goodRules.map(function (g) { return g + ' ' + (tgc[g] || 0); }).join(' · ') + ' (+), ' +
+      T.badRules.map(function (g) { return g + ' ' + (tgc[g] || 0); }).join(' · ') + ' (−)</span></div>' +
+      '<div class="kv"><b>귀인·살</b><span>' + esc(starNames) + '</span></div>' +
+      '<div class="kv"><b>오행 분포</b><span>' + E.ELEM_HANJA.map(function (h, i) { return h + ' ' + r.elements.counts[i]; }).join(' · ') + ' — 가장 두터운 ' + C.ELEM[d.maxE].ko + ', 가장 적은 ' + C.ELEM[d.minE].ko + '</span></div>' +
+      '<div class="kv"><b>대운</b><span>' + r.daeun.direction + ' · ' + r.daeun.ageText + ' 시작' + (d.daeun2027 ? ' · 2027년 현재 대운 ' + d.daeun2027.ganji + '(' + d.daeun2027.tenGod + ')' : '') + '</span></div>' +
+      '<div class="kv"><b>2027 세운</b><span class="notranslate">' + r.sewoon.ganji + '</span> (' + r.sewoon.tenGodStem + ' · ' + r.sewoon.tenGodBranch + ')</span></div>' +
+      '<div class="kv"><b>일지·년지</b><span class="notranslate">' + r.pillars.day.branchHanja + ' / ' + r.pillars.year.branchHanja + '</span></div>';
+    sec('1. 만세력 계산 근거 — 오행·십신·귀인·합충', starsHtml);
+    /* 2. 해석 */
+    sec('2. ' + T.title + ' 해석', p(T.approach) + p(dtext) + p(S.short) + p('참고 점수: ' + JA.topicScore(r, cat) + '점 — 점수는 명리 규칙에 따른 참고 지표이며 미래를 예측·보증하지 않습니다.'));
+    /* 3. 2027 좋은 달·주의 달 */
+    sec('3. 2027년 좋은 달 · 주의 달', '<p>이 주제에 힘이 실리는 달: <b>' + esc(mGood.join(', ') || '차분히 준비하는 해') + '</b></p>' +
+      '<p>한 번 더 살펴보면 좋은 달: <b>' + esc(mBad.join(', ') || '없음') + '</b></p>' +
+      (chungMonths.length ? '<p>일지·년지와 충(沖)하는 달: <b>' + esc(chungMonths.join(', ')) + '</b> — 계약·이동·중요 결정을 한 번 더 점검하기 좋은 달입니다.</p>' : '') +
+      (hyeongMonths.length ? '<p>일지·년지와 형(刑)하는 달: <b>' + esc(hyeongMonths.join(', ')) + '</b> — 일정·대화에서 마찰이 생기지 않게 여유를 두세요.</p>' : '') +
+      monthlyTable(r, cat === 'exam' || cat === 'job' ? 'career' : cat === 'money' ? 'wealth' : cat === 'marriage' ? 'love' : 'general'));
+    /* 4. 실천 조언 */
+    sec('4. 실천 조언', '<ol>' + T.tips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') +
+      '<li>보완 오행 ' + esc(r.lucky.elemHanja + '(' + r.lucky.elemKo + ')') + ' — ' + esc(r.lucky.color) + ', ' + esc(r.lucky.direction) + ' 방향, 숫자 ' + esc(r.lucky.numbers) + ', 음식 ' + esc(r.lucky.foods) + '</li></ol>');
+    if (cat === 'marriage') {
+      sec('5. 궁합 안내', '<p>상대 사주와 함께 보는 육십갑자 궁합은 <a href="https://culture.dangttuk.kr/compatibility.html" target="_blank" rel="noopener">글로벌 인연 궁합보기(compatibility)</a>에서 이어 볼 수 있으며, 두 사람의 사주를 깊이 다루는 풀이는 1:1 VIP 영상·대면 면담(기본 200만 원~)에서 상담합니다.</p>');
+    }
+    sec((cat === 'marriage' ? '6' : '5') + '. 법적·윤리적 고지', '<p>' + esc('본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요.') + '</p>');
+    return out;
+  };
+

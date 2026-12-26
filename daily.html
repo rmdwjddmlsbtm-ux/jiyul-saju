@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>매일 오늘의 사주 알림 — 오늘 일진·기운 점수·좋은 시간대 — 지율 JIYUL</title>
+<meta name="description" content="오늘 날짜(KST) 기준 년주·월주·일주 60갑자를 자동 계산해 내 사주와의 합·충·형·오행 상생을 풀이. 오늘의 기운 점수, 재물·업무·건강·인간관계 컨디션, 행운 색·방위·숫자·음식, 좋은 시간대, 매일 아침 알림(브라우저 알림·캘린더 .ics).">
+<meta name="keywords" content="오늘의 사주, 일진, 오늘 운세, 일일 사주, 매일 사주 알림, 기운 점수, 좋은 시간대, 삼재, 전환점 알림">
+<meta name="author" content="지율 (知律 · JIYUL) · 조영덕">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="canonical" href="https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/daily.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="지율 知律 · JIYUL">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="매일 오늘의 사주 알림 — 오늘 일진·기운 점수·좋은 시간대 — 지율 JIYUL">
+<meta property="og:description" content="오늘 날짜(KST) 기준 년주·월주·일주 60갑자를 자동 계산해 내 사주와의 합·충·형·오행 상생을 풀이. 오늘의 기운 점수, 재물·업무·건강·인간관계 컨디션, 행운 색·방위·숫자·음식, 좋은 시간대, 매일 아침 알림(브라우저 알림·캘린더 .ics).">
+<meta property="og:url" content="https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/daily.html">
+<meta property="og:image" content="https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="매일 오늘의 사주 알림 — 오늘 일진·기운 점수·좋은 시간대 — 지율 JIYUL">
+<meta name="twitter:description" content="오늘 날짜(KST) 기준 년주·월주·일주 60갑자를 자동 계산해 내 사주와의 합·충·형·오행 상생을 풀이. 오늘의 기운 점수, 재물·업무·건강·인간관계 컨디션, 행운 색·방위·숫자·음식, 좋은 시간대, 매일 아침 알림(브라우저 알림·캘린더 .ics).">
+<meta name="twitter:image" content="https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/og-image.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="지율 知律">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="css/jiyul.css?v=<!--@CSSVER-->">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "지율 · 매일 오늘의 사주 알림", "url": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/daily.html", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any (Web/PWA)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="지율 知律 홈">
+      <span class="brand-seal notranslate" aria-hidden="true">王</span>
+      <span class="brand-txt"><strong><span class="notranslate">지율</span><span class="lat notranslate">JIYUL</span></strong><small data-i18n="brand.sub">사주팔자 · 선거관운 · 대통령운 · 맞춤 부적</small></span>
+    </a>
+    <div class="head-right">
+      <span class="auth-slot" id="authSlot"></span>
+      <label class="lang-wrap"><span class="sr-only" data-i18n="lang.label">언어 선택</span>
+        <select id="langSelect" aria-label="Language / 언어 선택">
+          <option value="ko">한국어 KO</option>
+          <option value="en">English EN</option>
+          <option value="ja">日本語 JA</option>
+          <option value="zh">中文 ZH</option>
+          <option value="vi">Tiếng Việt VI</option>
+          <option value="th">ภาษาไทย TH</option>
+          <optgroup label="🌐 100+ languages (Google Translate)" id="langExtraGroup"></optgroup>
+        </select>
+      </label>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="index.html" data-i18n="nav.home">홈</a>
+    <a href="reading.html" data-i18n="nav.reading">사주풀이</a>
+    <a href="reading.html?mode=election" data-i18n="nav.election">선거·관운</a>
+    <a href="presidential.html" data-i18n="nav.presidential">대통령 특별관</a>
+    <a href="daily.html" class="is-active" aria-current="page" data-i18n="nav.daily">☀️ 오늘의 사주</a>
+    <a href="academy.html" data-i18n="nav.academy">🎓 명리 강의실</a>
+    <a href="talisman.html" data-i18n="nav.talisman">맞춤 부적</a>
+    <a href="member.html" data-i18n="nav.member">회원</a>
+    <a href="consultation.html" data-i18n="nav.consultation">VIP 면담</a>
+  </nav>
+</header>
+<div class="lang-banner" id="langBanner" hidden></div>
+
+<main id="main">
+  <section class="hero hero-sm">
+    <div class="wrap">
+      <p class="eyebrow">DAILY SAJU · 今日の運勢</p>
+      <h1>☀️ 매일 오늘의 사주 알림</h1>
+      <p class="hero-lead">오늘 날짜(KST) 기준 년주·월주·일주 60갑자를 자동 계산해, 내 사주와의 합·충·형·오행 상생을 비교하고 오늘의 기운 점수·컨디션·행운·좋은 시간대를 알려 드립니다. 매일 아침 알림도 받아 보세요.</p>
+      <p class="hero-lead" style="font-weight:800;color:var(--gold-2)" id="todayLabel"></p>
+    </div>
+  </section>
+
+  <div class="band band-tight">
+    <div class="wrap">
+      <!-- 내 사주 입력 -->
+      <div class="card card-gold-top">
+        <div class="section-head"><span class="section-num" aria-hidden="true">☯</span><h2>내 사주 입력 <small style="font-weight:600;font-size:12.5px;color:var(--muted)">한 번 입력하면 이 브라우저에 기억됩니다 (비회원도 가능)</small></h2></div>
+        <form id="dailyForm" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="dName">이름 (선택)</label><input type="text" id="dName" maxlength="24" placeholder="이름 또는 별칭"></div>
+            <div class="field"><span class="lbl">성별</span>
+              <div class="radio-row"><label class="radio-pill"><input type="radio" name="dgender" value="M" checked><span>남</span></label><label class="radio-pill"><input type="radio" name="dgender" value="F"><span>여</span></label></div>
+            </div>
+            <div class="field"><span class="lbl">달력</span>
+              <div class="radio-row"><label class="radio-pill"><input type="radio" name="dcalendar" value="solar" checked><span>양력</span></label><label class="radio-pill"><input type="radio" name="dcalendar" value="lunar"><span>음력</span></label><label class="check-pill" id="dLeapWrap" hidden style="margin-left:4px"><input type="checkbox" id="dLeapChk"><span style="min-width:0">윤달</span></label></div>
+            </div>
+            <div class="field"><span class="lbl">생년월일</span>
+              <div class="date-row"><select id="dYearSel" aria-label="년"></select><select id="dMonthSel" aria-label="월"></select><select id="dDaySel" aria-label="일"></select></div>
+            </div>
+            <div class="field"><label for="dExactTime">태어난 시각</label>
+              <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><input type="time" id="dExactTime" style="max-width:170px"><label class="check-row" style="margin:0"><input type="checkbox" id="dTimeUnknownChk"><span>모름</span></label></div>
+            </div>
+            <div class="field"><label class="check-row" for="dTstChk" style="margin-top:26px"><input type="checkbox" id="dTstChk"><span>한국 표준시 −30분 보정</span></label></div>
+            <div class="field span-2">
+              <div class="note-box" style="margin:0">
+                <label class="check-row" for="dConsentChk"><input type="checkbox" id="dConsentChk" required><span><b>[필수] 상담·풀이 기록 저장 및 개인정보 수집·이용 동의</b> <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">(내용 보기)</a></span></label>
+                <p class="hint" style="margin:8px 0 0">입력한 생년월일 정보는 이 브라우저(localStorage)에만 저장되어 매일 오늘의 사주를 계산하는 데 쓰이며, 조회 기록은 관리자 조회 이력에 저장됩니다. 실서버 DB 연동 시 서버에 안전하게 저장됩니다.</p>
+                <label class="check-row" for="dAlertChk" style="margin-top:10px"><input type="checkbox" id="dAlertChk"><span><b>[선택] 매일 사주 알림 수신 동의</b> (이메일 또는 연락처 선택 입력 — 동의한 분만 원장님 일일 알림 신청자에 저장)</span></label>
+                <input type="text" id="dAlertContact" placeholder="이메일 또는 연락처 (선택)" style="max-width:420px;margin-top:8px">
+              </div>
+            </div>
+          </div>
+          <div class="btn-row" style="margin-top:14px">
+            <button type="submit" class="btn btn-gold btn-lg" id="dailySubmitBtn">오늘의 사주 보기</button>
+            <button type="button" class="btn btn-outline" id="dailyClearBtn">저장된 내 사주·기록 초기화</button>
+          </div>
+          <p class="form-msg" id="dailyMsg" role="status"></p>
+        </form>
+      </div>
+
+      <!-- 3일 탭 -->
+      <div class="tabs" id="dayTabs" style="margin-top:18px" role="tablist">
+        <button type="button" data-day="-1" role="tab">← 어제</button>
+        <button type="button" data-day="0" class="is-active" role="tab">오늘</button>
+        <button type="button" data-day="1" role="tab">내일 →</button>
+      </div>
+
+      <!-- 결과 -->
+      <section id="dailyResult" hidden>
+        <div class="card card-gold-top">
+          <div class="result-head"><h3 id="dDateLabel">오늘의 사주</h3><span class="birth-line" id="dMyDm"></span></div>
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center" class="daily-top">
+            <div class="daily-score" id="dScoreCircle"><b id="dScoreNum">--</b><small>기운 점수</small></div>
+            <div>
+              <p class="summary-line" id="dAdvice" style="margin:0 0 8px"></p>
+              <p style="margin:0;font-size:13px;color:var(--muted)" id="dGradeLine"></p>
+            </div>
+          </div>
+          <div class="mini-stats" style="margin-top:14px">
+            <div class="mini-stat"><small>오늘 년주</small><strong class="notranslate" id="dYearP">-</strong></div>
+            <div class="mini-stat"><small>오늘 월주</small><strong class="notranslate" id="dMonthP">-</strong></div>
+            <div class="mini-stat"><small>오늘 일주</small><strong class="notranslate" id="dDayP">-</strong></div>
+            <div class="mini-stat"><small>오늘의 십신</small><strong id="dTg">-</strong></div>
+          </div>
+          <div class="note-box" id="dRelation"></div>
+
+          <h4 style="font-size:15px;color:var(--navy);margin:10px 0 8px">오늘의 컨디션</h4>
+          <div id="dCond"></div>
+
+          <div class="grid grid-2" style="margin-top:12px">
+            <div class="card" style="margin:0">
+              <h4 style="font-size:15px;color:var(--navy);margin:0 0 8px">🍀 오늘의 행운</h4>
+              <div id="dLucky" style="font-size:13.5px;line-height:1.8"></div>
+            </div>
+            <div class="card" style="margin:0">
+              <h4 style="font-size:15px;color:var(--navy);margin:0 0 8px">⏰ 좋은 시간대 · 주의 시간대</h4>
+              <div id="dHours" style="font-size:13.5px;line-height:1.7"></div>
+            </div>
+          </div>
+
+          <div class="btn-row no-print" style="margin-top:14px">
+            <button type="button" class="btn btn-outline" id="dCopyBtn">오늘의 사주 텍스트 복사</button>
+            <button type="button" class="btn btn-outline" id="dPrintBtn" data-i18n="common.print">🖨 인쇄 / PDF 저장</button>
+          </div>
+          <p class="hint" style="margin-top:10px">※ 오늘의 사주는 전통 명리학의 일진(日辰) 해석에 기반한 문화·참고 콘텐츠이며, 의학·투자·법률 판단의 근거가 아닙니다.</p>
+        </div>
+      </section>
+
+      <!-- 매일 알림 설정 -->
+      <div class="card card-navy" style="margin-top:18px">
+        <div class="section-head"><span class="section-num" aria-hidden="true">🔔</span><h2 style="color:#fff">매일 아침 알림 받기</h2></div>
+        <p style="color:#cfd8ea;font-size:13.5px">매일 같은 시각에 오늘의 사주를 알려 드립니다. 아래 세 가지 방법을 모두 제공합니다.</p>
+
+        <div class="form-grid" style="margin-top:10px">
+          <div class="card" style="margin:0;background:rgba(255,255,255,.06);border-color:rgba(200,162,74,.45);color:#eef2fa">
+            <h3 style="font-size:16px;color:#fff;margin:0 0 6px">1️⃣ 브라우저 알림</h3>
+            <p style="font-size:12.5px;color:#b9c5da;margin:0 0 8px">희망 시각을 고르고 알림 권한을 허용하세요. (이 페이지가 열려 있을 때 동작)</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <input type="time" id="notifyTime" value="07:30" style="padding:10px;border-radius:10px;border:1px solid rgba(200,162,74,.5);background:#0f1b2d;color:#fff;font-weight:800;max-width:140px">
+              <button type="button" class="btn btn-gold btn-sm" id="enableNotifyBtn">🔔 매일 아침 알림 설정</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="testNotifyBtn">지금 테스트 알림</button>
+            </div>
+            <p class="hint" id="notifyStatus" style="color:#b9c5da;margin-top:8px"></p>
+          </div>
+          <div class="card" style="margin:0;background:rgba(255,255,255,.06);border-color:rgba(200,162,74,.45);color:#eef2fa">
+            <h3 style="font-size:16px;color:#fff;margin:0 0 6px">2️⃣ 휴대폰 캘린더 매일 반복 알림 (.ics)</h3>
+            <p style="font-size:12.5px;color:#b9c5da;margin:0 0 8px">매일 반복(RRULE:FREQ=DAILY) 일정 파일을 내려받아 휴대폰 캘린더에 등록하면, 페이지를 닫아도 매일 아침 알림을 받을 수 있습니다.</p>
+            <button type="button" class="btn btn-gold btn-sm" id="icsDailyBtn">📅 휴대폰 매일 반복 캘린더 알림 (.ics 다운로드)</button>
+          </div>
+        </div>
+
+        <div class="note-box" style="margin-top:14px;background:rgba(255,255,255,.07);border-left-color:var(--gold);color:#dfe6f5">
+          <p style="margin:0 0 6px;font-size:13px"><b>3️⃣ [선택] 매일 사주 알림 수신 동의(이메일/연락처)</b> — 위 내 사주 입력란의 선택 동의에 연락처를 적고 오늘의 사주를 조회하시면 <b>일일 알림 신청자</b>에 저장됩니다.</p>
+          <p class="hint" style="margin:0;color:#b9c5da">정적 시범판에서는 자동 이메일·문자를 발송하지 않습니다. 브라우저 알림은 이 페이지가 열려 있을 때, 캘린더(.ics)는 휴대폰 캘린더에 등록한 뒤부터 동작하며, 실서버 연동 시 매일 아침 메일·카카오 알림톡으로 발송됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-brand"><span class="brand-seal notranslate" aria-hidden="true">王</span><div><strong>지율 知律 · JIYUL</strong><small>사주팔자 · 선거관운 · 대통령운 · 맞춤 부적 · 1:1 VIP 면담</small></div></div>
+    <div class="foot-sec"><h4 data-i18n="ft.family">패밀리 사이트</h4>
+      <ul class="family-links">        <li><a href="https://한국jj인재개발진흥원.com" target="_blank" rel="noopener">한국JJ인재개발진흥원</a></li>
+        <li><a href="https://dangttuk.kr" target="_blank" rel="noopener">당뚝마을</a></li>
+        <li><a href="https://news.w-love.co.kr" target="_blank" rel="noopener">긍정의 뉴스</a></li>
+        <li><a href="https://www.대한스포츠문화교육협회.com/" target="_blank" rel="noopener">대한스포츠문화교육협회</a></li>
+        <li><a href="https://job.dangttuk.kr/" target="_blank" rel="noopener">소상공인일자리지원센터</a></li>
+        <li><a href="https://jjkorea.re.kr" target="_blank" rel="noopener">케이푸드건강문화연구소</a></li>
+        <li><a href="https://culture.dangttuk.kr/" target="_blank" rel="noopener">글로벌 인연</a></li></ul>
+    </div>
+    <ul class="foot-links">
+      <li><a href="reading.html" data-i18n="nav.reading">사주풀이</a></li>
+      <li><a href="reading.html?mode=election" data-i18n="nav.election">선거·관운</a></li>
+      <li><a href="presidential.html" data-i18n="nav.presidential">대통령 특별관</a></li>
+      <li><a href="daily.html" data-i18n="nav.daily">☀️ 오늘의 사주</a></li>
+      <li><a href="talisman.html" data-i18n="nav.talisman">맞춤 부적</a></li>
+      <li><a href="terms.html" data-i18n="ft.terms">이용약관</a></li>
+      <li><a href="privacy.html" data-i18n="ft.privacy">개인정보처리방침</a></li>
+      <li><a href="refund.html" data-i18n="ft.refund">환불규정</a></li>
+      <li><a href="consultation.html" data-i18n="ft.consult">VIP 면담 신청</a></li>
+      <li><a href="admin.html" data-i18n="ft.admin">관리자</a></li>
+    </ul>
+    <p class="foot-biz">당뚝마을누룽지연구소 404-22-00844 · 대표 조영덕 · 경북 구미시 형곡로 240 · 054-443-6655 · 통신판매업 제2019-경북구미-0397호</p>
+    <p class="foot-legal" data-i18n="legal.short">본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요.</p>
+    <div class="foot-bottom"><span>© 2026 JIYUL 知律 · 지율. All rights reserved.</span><span>rmdwjddmlsbtm-ux.github.io/jiyul-saju</span></div>
+  </div>
+</footer>
+
+<div class="print-watermark" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="지율 知律 王">
+  <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="4"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="100" y="128" text-anchor="middle" font-family="'Noto Serif CJK KR','Noto Serif KR','Batang',serif" font-size="86" font-weight="700" fill="currentColor">王</text>
+  <text x="100" y="30" text-anchor="middle" font-family="'Noto Sans CJK KR',sans-serif" font-size="13" letter-spacing="4" fill="currentColor">知律</text>
+  <text x="100" y="184" text-anchor="middle" font-family="'FreeSans',Arial,sans-serif" font-size="12" letter-spacing="5" fill="currentColor">JIYUL</text>
+</svg></div>
+<div class="print-seal" aria-hidden="true">
+  <span class="ps-badge"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="지율 知律 王">
+  <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="4"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="100" y="128" text-anchor="middle" font-family="'Noto Serif CJK KR','Noto Serif KR','Batang',serif" font-size="86" font-weight="700" fill="currentColor">王</text>
+  <text x="100" y="30" text-anchor="middle" font-family="'Noto Sans CJK KR',sans-serif" font-size="13" letter-spacing="4" fill="currentColor">知律</text>
+  <text x="100" y="184" text-anchor="middle" font-family="'FreeSans',Arial,sans-serif" font-size="12" letter-spacing="5" fill="currentColor">JIYUL</text>
+</svg></span>
+  <span class="ps-text">知律 · 지율 (JIYUL) 정품 낙관<br><span class="ps-date" id="printDate"></span></span>
+</div>
+
+<script src="js/jiyul-config.js?v=20261227c"></script>
+<script src="js/jiyul-i18n.js?v=20261227c"></script>
+<script src="js/jiyul-common.js?v=20261227c"></script>
+<script src="js/saju-jie-data.js?v=20261227c"></script>
+<script src="js/saju-lunar-data.js?v=20261227c"></script>
+<script src="js/saju-engine.js?v=20261227c"></script>
+<script src="js/saju-content.js?v=20261227c"></script>
+<script src="js/jiyul-content.js?v=20261227c"></script>
+<script src="js/jiyul-analysis.js?v=20261227c"></script>
+<script src="js/daily.js?v=20261227c"></script>

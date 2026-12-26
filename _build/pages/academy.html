@@ -1,0 +1,71 @@
+<!--@HEADER-->
+<main id="main">
+  <section class="hero hero-sm">
+    <div class="wrap">
+      <p class="eyebrow">JIYUL ACADEMY · 知律 明理 講義</p>
+      <h1>🎓 지율 명리학 강의실 · 영상 아카데미</h1>
+      <p class="hero-lead">음양오행·천간·지지·합충·세운·대운을 초급·중급·심화 순서로 배우는 무료 강의실입니다. 모든 강좌에 핵심 노트·도표·퀴즈가 함께 있으며, 새 강좌가 매일 추가됩니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-ghost" href="#acList">강좌 목록 보기</a>
+        <a class="btn btn-ghost" href="reading.html">내 사주로 복습하기</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="band band-tight">
+    <div class="wrap">
+      <div class="card card-gold-top">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center">
+          <div>
+            <h2 style="font-family:var(--serif);font-size:21px;color:var(--navy);margin:0 0 4px">내 학습 진도</h2>
+            <p class="hint" id="acProgText" style="margin:0">강좌를 불러오는 중…</p>
+          </div>
+          <div style="min-width:220px;flex:1;max-width:360px">
+            <div class="el-bar" style="height:14px"><i class="e2" id="acProgBar" style="width:0%"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs" id="acLevelTabs" style="margin-top:16px"></div>
+      <div id="acNotice" class="note-box" hidden></div>
+      <div class="grid grid-2" id="acList"></div>
+
+      <!-- 강좌 상세 -->
+      <section id="acDetail" hidden style="margin-top:18px">
+        <div class="card card-gold-top">
+          <div class="result-head"><h3 id="acTitle" style="font-family:var(--serif);font-size:23px;color:var(--navy);margin:0"></h3><button type="button" class="btn btn-outline btn-sm" id="acCloseBtn">목록으로</button></div>
+          <p class="birth-line" id="acMeta"></p>
+          <p id="acSummary" style="font-size:14.5px;color:var(--ink-2);margin:8px 0 12px"></p>
+
+          <div id="acVideo" style="margin:0 0 14px;border-radius:14px;overflow:hidden;background:#0f1b2d"></div>
+
+          <h4 style="font-family:var(--serif);font-size:18px;color:var(--navy);border-left:4px solid var(--gold);padding-left:10px">📒 핵심 노트</h4>
+          <div id="acNotes" class="report"></div>
+
+          <div id="acTableWrap"></div>
+
+          <h4 style="font-family:var(--serif);font-size:18px;color:var(--navy);border-left:4px solid var(--gold);padding-left:10px;margin-top:18px">📝 퀴즈</h4>
+          <form id="acQuiz"></form>
+          <p class="form-msg" id="acQuizMsg" role="status"></p>
+
+          <div class="btn-row no-print" style="margin-top:14px">
+            <button type="button" class="btn btn-gold" id="acCompleteBtn">✅ 수강 완료 체크</button>
+            <button type="button" class="btn btn-outline" id="acPrintBtn" data-i18n="common.print">🖨 인쇄 / PDF 저장</button>
+          </div>
+          <p class="hint" id="acDoneNote" style="margin-top:8px"></p>
+        </div>
+      </section>
+
+      <div class="card" style="margin-top:18px">
+        <h3 style="font-size:16px;color:var(--navy);margin:0 0 6px">📚 강의실 운영 안내</h3>
+        <p class="hint" style="margin:0">· 강좌 데이터는 <code>data/lessons.json</code> 하나로 관리됩니다. 새 강좌(JSON 1개)를 그 파일에 추가해 배포하면 사이트 강좌 목록·최신 배지·진도율이 자동으로 업데이트됩니다.</p>
+        <p class="hint" style="margin:6px 0 0">· 영상은 YouTube/Vimeo 임베드 슬롯을 지원합니다. 아직 촬영 전인 강좌는 가짜 영상 링크 대신 핵심 노트·도표·퀴즈로 학습할 수 있습니다.</p>
+        <p class="hint" style="margin:6px 0 0">· 학습 진도는 이 브라우저(localStorage)에만 저장되며, 실서버 DB 연동 시 회원 계정에 저장됩니다.</p>
+        <p class="hint" style="margin:6px 0 0">※ 본 강의실은 전통 명리학을 소개하는 문화·교육 참고 콘텐츠이며, 의학·투자·법률·선거 판단의 근거가 아닙니다.</p>
+      </div>
+    </div>
+  </div>
+</main>
+<!--@FOOTER-->
+<!--@PRINTMARK-->
+<!--@SCRIPTS-->
