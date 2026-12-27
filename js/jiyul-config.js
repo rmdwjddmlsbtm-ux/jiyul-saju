@@ -1,11 +1,14 @@
 /* 지율 (知律 · JIYUL) — 공통 설정 · 결제 1줄 교체 구조
  * ─────────────────────────────────────────────────────────────
  *  결제 URL을 바꾸려면 아래 PAYMENT_CONFIG 값 1줄만 교체하면 됩니다.
- *  · reportUrl        : 일반 정밀 리포트 5,000원 (당뚝마을 KICC 카드결제 링크 연결됨)
- *  · electionUrl      : 선거·관운·리더십 심층 99,000원 (신규 PG 승인 대기)
- *  · talismanUrl      : 맞춤 디지털 기원 부적 50,000원 (신규 PG 승인 대기)
- *  · presidentialUrl  : 대통령·국가리더십 특별관 5,000,000원 (고액 결제 — 상담·계좌·신규 PG 대기)
- *  · consultationPrepayUrl : 1:1 VIP 면담 기본 200만 원~ 선결제 (원장님 확인 후 안내)
+ *  · reportUrl        : 일반 정밀 리포트 5,000원 (당뚝마을 KICC 카드결제 링크 연결됨 · O/95)
+ *  · electionUrl      : 선거·관운·리더십 심층 99,000원 (당뚝마을 KICC 결제 연결됨 · O/97)
+ *  · talismanUrl      : 맞춤 디지털 기원 부적 50,000원 (당뚝마을 KICC 결제 연결됨 · O/96)
+ *  · presidentialUrl  : 대통령·국가리더십 특별관 5,000,000원 (당뚝마을 KICC 결제 연결됨 · O/99)
+ *  · consultationPrepayUrl : 1:1 VIP 면담 기본 200만 원~ 선결제 (당뚝마을 KICC 결제 연결됨 · O/98)
+ *  · tarotUrl         : 정통 78장 타로 심층 리딩 10,000원 (당뚝마을 KICC 결제 연결됨 · O/100)
+ *
+ *  ※ 결제수단(당뚝마을 KICC): 신용카드 · 가상계좌 · 계좌이체 · 무통장입금(농협 777-02-319666 조영덕)
  *
  *  ※ 가짜 결제 성공 처리 금지:
  *     `verified:true` + `verify(orderId)` 서버 검증 함수가 붙기 전에는
@@ -23,19 +26,23 @@
     reportOrderParam: 'order_id',
 
     electionPrice: 99000,
-    electionUrl: '',                 // ← 신규 PG 승인 후 1줄 교체
+    electionUrl: 'https://dangttuk.kr/surl/O/97',   // 당뚝마을 KICC 비노출 상품 (99,000원 · 배송비 0원)
     electionName: '지율 선거·관운·리더십 심층 리포트 (99,000원)',
 
     talismanPrice: 50000,
-    talismanUrl: '',                 // ← 신규 PG 승인 후 1줄 교체
+    talismanUrl: 'https://dangttuk.kr/surl/O/96',   // 당뚝마을 KICC 비노출 상품 (50,000원 · 배송비 0원)
     talismanName: '지율 맞춤 디지털 기원 부적 (50,000원)',
 
     presidentialPrice: 5000000,
-    presidentialUrl: '',             // ← 고액 결제(상담·계좌·신규 PG) 연결 후 1줄 교체
+    presidentialUrl: 'https://dangttuk.kr/surl/O/99', // 당뚝마을 KICC 비노출 상품 (5,000,000원 · 배송비 0원)
     presidentialName: '지율 대통령·국가리더십 특별관 (5,000,000원)',
 
     consultationPriceFrom: 2000000,
-    consultationPrepayUrl: '',       // ← VIP 면담 선결제 링크 (원장님 확인 후 안내)
+    consultationPrepayUrl: 'https://dangttuk.kr/surl/O/98', // 당뚝마을 KICC 비노출 상품 (2,000,000원~ · 배송비 0원)
+
+    tarotPrice: 10000,
+    tarotUrl: 'https://dangttuk.kr/surl/O/100',     // 당뚝마을 KICC 비노출 상품 (10,000원 · 배송비 0원)
+    tarotName: '지율 정통 78장 타로 심층 리딩 (10,000원)',
 
     verified: false,                 // 서버 결제 검증 연동 완료 시에만 true
     verifyBaseUrl: '',               // GET ?orderId=... → {ok:true}

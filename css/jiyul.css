@@ -441,3 +441,74 @@ table.tbl td.num{white-space:nowrap}
   .talisman-stage canvas{max-width:340px}
 }
 @media (prefers-reduced-motion:reduce){.m-spin-slow,.m-spin-rev{animation:none!important}}
+
+
+/* ───── 타로 페이지 (2026-12-27) ───── */
+.tarot-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:720px){.tarot-modes{grid-template-columns:1fr}}
+.tarot-mode{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line-2);border-radius:14px;padding:12px 14px;cursor:pointer;background:var(--paper)}
+.tarot-mode input{margin-top:4px}
+.tarot-mode span{display:flex;flex-direction:column;gap:2px}
+.tarot-mode b{font-size:14.5px;color:var(--navy)}
+.tarot-mode small{font-size:12px;color:var(--muted)}
+.tarot-deck{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:18px}
+.tcard-wrap{width:170px;height:250px;perspective:1000px}
+@media(max-width:600px){.tcard-wrap{width:104px;height:156px}}
+.tcard{all:unset;cursor:pointer;display:block;width:100%;height:100%}
+.tcard-inner{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.tcard-wrap.is-flipped .tcard-inner{transform:rotateY(180deg)}
+.tface{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 10px 24px rgba(15,27,45,.22)}
+.tback{background:radial-gradient(circle at 50% 35%,#1c3150,#0F1B2D 70%);border:2px solid var(--gold);color:var(--gold)}
+.tback .tb-seal{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1}
+.tback .tb-star{font-size:14px;margin-top:6px;letter-spacing:.3em}
+.tfront{transform:rotateY(180deg);background:linear-gradient(180deg,#fffdf7,#f6efe0);border:2px solid var(--gold);color:var(--navy);padding:8px;text-align:center}
+.tcard-wrap.is-reversed .tfront{transform:rotateY(180deg) rotate(180deg)}
+.tcp-num{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--gold-deep)}
+.tcp-icon{font-size:36px;line-height:1.2}
+.tcp-name{font-family:var(--serif);font-size:15px;font-weight:700}
+.tcp-suit{font-size:10.5px;color:var(--muted);margin-top:4px}
+@media(max-width:600px){.tcp-num{font-size:13px}.tcp-icon{font-size:22px}.tcp-name{font-size:11.5px}.tcp-suit{font-size:8.5px}.tback .tb-seal{font-size:30px}}
+.tarot-result{margin-top:6px}
+.tres-meta{font-size:13px;color:var(--muted);margin:0 0 10px}
+.tres-preview{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.tres-brief{border:1px solid var(--line-2);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.tres-brief-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.tres-pos{font-size:11px;font-weight:800;background:var(--navy);color:#fff;border-radius:999px;padding:2px 9px}
+.tres-brief-head b{font-family:var(--serif);font-size:17px;color:var(--navy)}
+.tres-brief-head small{color:var(--muted)}
+.tres-line{font-size:13.5px;line-height:1.65;margin:6px 0 0}
+.tcd-kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw-chip{display:inline-block;border:1px solid var(--gold);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;color:var(--gold-deep);background:rgba(200,162,74,.08)}
+.tres-story{border-left:4px solid var(--gold);padding:6px 0 6px 14px;margin:6px 0 14px}
+.tres-story h4{margin:0 0 4px;font-size:15px;color:var(--navy)}
+.tres-story p{margin:0;font-size:14px;line-height:1.7}
+.tres-main{margin:0 0 12px}
+.tres-main h4{margin:0;font-size:15px;color:var(--gold-deep)}
+.tarot-card-detail{border:1px solid var(--line-2);border-radius:16px;padding:14px 16px;margin:14px 0;background:var(--paper)}
+.tcd-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.tcd-badge{background:var(--navy);color:#fff;font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 10px}
+.tcd-head h4{margin:0;font-family:var(--serif);font-size:20px;color:var(--navy)}
+.tcd-head h4 small{font-family:var(--font);font-size:12px;color:var(--muted);font-weight:600}
+.tcd-dlg{font-size:14px;line-height:1.7;margin:10px 0;background:rgba(200,162,74,.08);border-radius:12px;padding:10px 12px}
+.tcd-grid{display:grid;gap:8px}
+.tcd-row{display:grid;grid-template-columns:96px 1fr;gap:10px;font-size:13.5px;line-height:1.65}
+.tcd-row b{color:var(--navy)}
+.tcd-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:12px}
+.tcd-act{border:1px solid var(--line-2);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.55;background:#fff}
+.tcd-act b{display:block;font-size:11.5px;color:var(--gold-deep);margin-bottom:4px}
+.tcd-act.is-warn{border-color:#e0b0aa}
+.tcd-act.is-time{border-color:#b7cda8}
+.tcd-follow-wrap{margin-top:14px}
+.tcd-follow-title,.tcd-follow-title2{font-size:12.5px;font-weight:800;color:var(--navy);margin:10px 0 6px}
+.tcd-chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip-q{border:1px solid var(--gold);background:#fff;border-radius:999px;padding:7px 12px;font-size:12.5px;font-weight:700;color:var(--navy);cursor:pointer}
+.chip-q:hover,.chip-q.is-used{background:var(--gold);color:#0F1B2D}
+.tcd-answer{margin-top:8px;border-left:3px solid var(--gold);padding:6px 0 6px 12px;font-size:13.5px;line-height:1.65}
+.tcd-answer b{display:block;color:var(--navy)}
+.tcd-answer p{margin:3px 0 0}
+.tarot-unlock{margin-top:12px;text-align:left}
+.tarot-unlock label{font-size:12px;color:var(--muted);display:block;margin-bottom:4px}
+.tarot-unlock-row{display:flex;gap:6px}
+.tarot-unlock-row input{flex:1;min-width:0;padding:8px 10px;border:1.5px solid var(--line-2);border-radius:10px;font-size:13px}
+.tarot-guide{margin:0;padding-left:18px;font-size:13.5px;line-height:1.75}
+.tarot-guide li{margin-bottom:6px}

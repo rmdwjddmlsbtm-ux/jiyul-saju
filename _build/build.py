@@ -21,6 +21,7 @@ NAV = [
     ('daily', 'daily.html', 'nav.daily', '☀️ 오늘의 사주'),
     ('academy', 'academy.html', 'nav.academy', '🎓 명리 강의실'),
     ('talisman', 'talisman.html', 'nav.talisman', '맞춤 부적'),
+    ('tarot', 'tarot.html', 'nav.tarot', '🔮 타로 리딩'),
     ('member', 'member.html', 'nav.member', '회원'),
     ('consultation', 'consultation.html', 'nav.consultation', 'VIP 면담'),
 ]
@@ -76,6 +77,7 @@ FOOTER = '''<footer class="site-foot">
       <li><a href="presidential.html" data-i18n="nav.presidential">대통령 특별관</a></li>
       <li><a href="daily.html" data-i18n="nav.daily">☀️ 오늘의 사주</a></li>
       <li><a href="talisman.html" data-i18n="nav.talisman">맞춤 부적</a></li>
+      <li><a href="tarot.html" data-i18n="nav.tarot">🔮 타로 리딩</a></li>
       <li><a href="terms.html" data-i18n="ft.terms">이용약관</a></li>
       <li><a href="privacy.html" data-i18n="ft.privacy">개인정보처리방침</a></li>
       <li><a href="refund.html" data-i18n="ft.refund">환불규정</a></li>
@@ -175,6 +177,14 @@ META = {
         'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 맞춤 디지털 기원 부적", "url": BASE + "talisman.html", "provider": LD_ORG, "serviceType": "디지털 기원 부적 콘텐츠", "offers": {"@type": "Offer", "price": "50000", "priceCurrency": "KRW"}}],
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/talisman.js'],
     },
+    'tarot': {
+        'title': '정통 78장 타로 심층 리딩 (10,000원) — 원카드·쓰리카드·주제별 12종 — 지율 JIYUL',
+        'desc': '메이저 22장·마이너 56장 정통 78장 타로 덱으로 오늘의 메시지(원카드 무료 맛보기), 과거·현재·미래 쓰리카드, 연애·재물·사업·직장·합격·건강 등 12개 주제별 심층 리딩. 카드별 정·역방향 해설·행동 가이드·후속 질문 대화 · 10,000원.',
+        'keywords': '타로, 타로카드, 78장 타로, 타로 리딩, 타로 심층, 쓰리카드, 원카드, 오늘의 타로, 연애 타로, 재물 타로, 사업 타로, 합격 타로, 지율',
+        'path': 'tarot.html',
+        'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 정통 78장 타로 심층 리딩", "url": BASE + "tarot.html", "provider": LD_ORG, "serviceType": "타로 리딩 콘텐츠", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "KRW"}}],
+        'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/tarot.js'],
+    },
     'member': {
         'title': '회원 포털 — 내 사주 보관함·질문·부적·VIP 면담 — 지율 JIYUL',
         'desc': '지율 회원 포털. 내 사주 보관함, 자유 질문·답변, 부적 신청, 1:1 VIP 면담 신청 내역을 한 곳에서 관리합니다.',
@@ -226,7 +236,7 @@ META = {
     },
 }
 
-SITEMAP_PAGES = ['', 'reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'member.html', 'consultation.html', 'privacy.html', 'terms.html', 'refund.html']
+SITEMAP_PAGES = ['', 'reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html', 'member.html', 'consultation.html', 'privacy.html', 'terms.html', 'refund.html']
 
 
 def build_header(active):
@@ -324,7 +334,7 @@ def build():
     # sitemap
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for p in SITEMAP_PAGES:
-        pri = '1.0' if p == '' else ('0.8' if p in ('reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html') else '0.5')
+        pri = '1.0' if p == '' else ('0.8' if p in ('reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html') else '0.5')
         sm.append(f'  <url><loc>{BASE}{p}</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>{pri}</priority></url>')
     sm.append('</urlset>')
     io.open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sm) + '\n')
