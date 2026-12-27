@@ -200,12 +200,12 @@ META = {
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/talisman.js'],
     },
     'election-talisman': {
-        'title': '당선 기원부적 (10,000,000원) — 王 3등급 자동 배정 · 황금/은빛/흑빛 王 — 지율 JIYUL',
-        'desc': '이름·생년월일(양/음력)·시각·기원 문구를 넣으면 관운·리더십 참고 지표에 따라 上品·黃金王符(황금 王) / 中品·白銀王符(은빛 王) / 下品·漆黑王符(흑빛 王)로 자동 배정되는 당선 기원부적(當選 祈願符). 3종 공통 10,000,000원 · 구매자 선택 불가 · 개인 각인 1080×1920 고해상도 PNG. 전통 명리 참고용 개인 기원 디지털 아트이며 당선을 보장하거나 예측하지 않습니다.',
-        'keywords': '당선 기원부적, 當選 祈願符, 황금 王, 은빛 王, 흑빛 王, 黃金王符, 白銀王符, 漆黑王符, 관운, 리더십, 지율, JIYUL',
+        'title': '당선 기원부적 (10,000,000원) — 봉인된 王의 부적 · 黃金王符·白銀王符·漆黑王符 — 지율 JIYUL',
+        'desc': '이름·생년월일(양/음력)·시각·기원 문구를 넣으면 전통 명리에 따라 세 가지 왕(王)의 기운 — 黃金王符(황금 王) / 白銀王符(은빛 王) / 漆黑王符(흑빛 王) — 가운데 하나가 자동 배정되어 봉인되는 당선 기원부적(當選 祈願符). 결제·입금 확인 전에는 봉인된 王의 부적만 표시되며, 봉인 해제 후 개인 각인 1080×1920 고해상도 PNG가 공개됩니다. 3종 공통 10,000,000원 · 구매자 선택 불가. 전통 명리 참고용 개인 기원 디지털 아트이며 당선을 보장하거나 예측하지 않습니다.',
+        'keywords': '당선 기원부적, 當選 祈願符, 황금 王, 은빛 王, 흑빛 王, 黃金王符, 白銀王符, 漆黑王符, 봉인, 관운, 리더십, 지율, JIYUL',
         'path': 'election-talisman.html',
         'active': 'talisman',
-        'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 당선 기원부적 (當選 祈願符) — 王 3등급 자동 배정", "url": BASE + "election-talisman.html", "provider": LD_ORG, "serviceType": "개인 기원 디지털 아트 콘텐츠", "description": "관운·리더십 참고 지표 구간에 따라 上品·黃金王符 / 中品·白銀王符 / 下品·漆黑王符로 자동 배정되는 개인 각인 디지털 부적. 전통 명리 참고용이며 당선을 보장하거나 예측하지 않습니다.", "offers": {"@type": "Offer", "price": "10000000", "priceCurrency": "KRW"}}],
+        'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 당선 기원부적 (當選 祈願符) — 봉인된 王의 부적", "url": BASE + "election-talisman.html", "provider": LD_ORG, "serviceType": "개인 기원 디지털 아트 콘텐츠", "description": "전통 명리에 따라 세 가지 왕(王)의 기운(黃金王符 / 白銀王符 / 漆黑王符) 중 하나가 자동 배정되어 봉인되는 개인 각인 디지털 부적. 결제·입금 확인 후 봉인이 해제되어 배정된 王의 기운과 각인 원본이 공개됩니다. 전통 명리 참고용이며 당선을 보장하거나 예측하지 않습니다.", "offers": {"@type": "Offer", "price": "10000000", "priceCurrency": "KRW"}}],
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/saju-jie-data.js', 'js/saju-lunar-data.js', 'js/saju-engine.js', 'js/saju-content.js', 'js/jiyul-content.js', 'js/jiyul-analysis.js', 'js/election-talisman.js'],
     },
     'tarot': {
