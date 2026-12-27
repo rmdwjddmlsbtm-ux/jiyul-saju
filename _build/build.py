@@ -6,7 +6,7 @@ import os, json, io
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PAGES_DIR = os.path.join(ROOT, '_build', 'pages')
 BASE = 'https://jiyul.dangttuk.kr/'
-VER = '20261227f'
+VER = '20261227g'
 
 
 def esc(s):
@@ -15,7 +15,7 @@ def esc(s):
 
 NAV = [
     ('home', 'index.html', 'nav.home', '홈'),
-    ('newyear', 'reading.html?category=newyear', 'nav.newyear', '🐍 2027 신년운세', 'hot'),
+    ('newyear', 'reading.html?category=newyear', 'nav.newyear', '🐏 2027 신년운세', 'hot'),
     ('reading', 'reading.html', 'nav.reading', '사주풀이'),
     ('election', 'reading.html?mode=election', 'nav.election', '선거·관운'),
     ('presidential', 'presidential.html', 'nav.presidential', '대통령 특별관'),
@@ -74,7 +74,7 @@ FOOTER = '''<footer class="site-foot">
     </div>
     <ul class="foot-links">
       <li><a class="kakao-foot-link" href="https://pf.kakao.com/_ZubkX/friend" target="_blank" rel="noopener">💬 카톡 채널 추가</a></li>
-      <li><a href="reading.html?category=newyear" data-i18n="nav.newyear">🐍 2027 신년운세</a></li>
+      <li><a href="reading.html?category=newyear" data-i18n="nav.newyear">🐏 2027 신년운세</a></li>
       <li><a href="reading.html" data-i18n="nav.reading">사주풀이</a></li>
       <li><a href="reading.html?mode=election" data-i18n="nav.election">선거·관운</a></li>
       <li><a href="presidential.html" data-i18n="nav.presidential">대통령 특별관</a></li>
