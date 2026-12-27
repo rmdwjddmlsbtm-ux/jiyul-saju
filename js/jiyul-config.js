@@ -66,7 +66,7 @@
     bizTel: '054-443-6655',
     bizMailOrder: '제2019-경북구미-0397호',
     consultant: '원장 조영덕 (지율 · 知律)',
-    consultRoomAddr: '경북 구미시 형곡로 240 상담실 (예약 후 방문)',
+    consultRoomAddr: '경상북도 상주시 내서면 서원리 544 (사전 예약제 · 상세 오시는 길은 예약 확정 후 개별 안내)',
     jitsiPrefix: 'jiyul-vip-',
     auth: {
       provider: 'localStorage', // 'localStorage' | 'supabase' | 'firebase'

@@ -76,7 +76,7 @@
     var L = ['[지율 VIP 면담 브리핑]'];
     L.push('접수번호: ' + c.id);
     L.push('접수일시: ' + J.fmtDateTime(c.createdAt));
-    L.push('상담 방식: ' + (c.method === 'inperson' ? '🤝 직접 대면 면담 (경북 구미 상담실)' : '📹 1:1 영상 면담 (Jitsi Meet 비공개 룸)'));
+    L.push('상담 방식: ' + (c.method === 'inperson' ? '🤝 직접 대면 면담 (경상북도 상주시 내서면 서원리 544 · 사전 예약제)' : '📹 1:1 영상 면담 (Jitsi Meet 비공개 룸)'));
     L.push('분야·역할: ' + (c.field || '-'));
     L.push('고객: ' + (c.name || '-') + ' / ' + (c.phone || '-') + ' / ' + (c.email || '-'));
     if (c.saju) {
@@ -102,7 +102,7 @@
     return [
       ['항목', '내용'],
       ['접수번호', c.id], ['접수일시', J.fmtDateTime(c.createdAt)],
-      ['상담방식', c.method === 'inperson' ? '직접 대면 면담 (경북 구미 상담실)' : '1:1 영상 면담 (Jitsi Meet 비공개 룸)'],
+      ['상담방식', c.method === 'inperson' ? '직접 대면 면담 (경상북도 상주시 내서면 서원리 544 · 사전 예약제)' : '1:1 영상 면담 (Jitsi Meet 비공개 룸)'],
       ['분야·역할', c.field || ''], ['이름', c.name || ''], ['연락처', c.phone || ''], ['이메일', c.email || ''],
       ['사주 4주8자', (c.saju && c.saju.pillars) || ''], ['십신', (c.saju && c.saju.tenGods) || ''],
       ['오행', (c.saju && c.saju.elements) || ''], ['신강·신약', (c.saju && c.saju.strength) || ''],
@@ -171,7 +171,7 @@
       $('csFormCard').hidden = true;
       $('csDone').hidden = false;
       $('csDoneInfo').innerHTML = '<b>접수번호 ' + J.esc(rec.id) + '</b> · ' + J.esc(J.fmtDateTime(rec.createdAt)) + '<br>' +
-        (method === 'inperson' ? '🤝 직접 대면 면담 — 경북 구미시 형곡로 240 상담실 (예약 후 방문)' : '📹 1:1 영상 면담 — Jitsi Meet 비공개 룸 (일정 확정 후 링크 활성)') +
+        (method === 'inperson' ? '🤝 직접 대면 면담 — 경상북도 상주시 내서면 서원리 544 (사전 예약제 · 상세 오시는 길은 예약 확정 후 개별 안내)' : '📹 1:1 영상 면담 — Jitsi Meet 비공개 룸 (일정 확정 후 링크 활성)') +
         '<br>분야·역할: ' + J.esc(field) + '<br>희망 일시: ' + J.esc(preferred.replace('T', ' ')) +
         '<br>상태: <b>' + J.esc(rec.status) + '</b>';
       $('briefText').textContent = buildBrief(rec);

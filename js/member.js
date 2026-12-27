@@ -22,7 +22,7 @@
     var L = ['[지율 VIP 면담 브리핑]'];
     L.push('접수번호: ' + c.id);
     L.push('접수일시: ' + J.fmtDateTime(c.createdAt));
-    L.push('상담 방식: ' + (c.method === 'inperson' ? '🤝 직접 대면 면담 (경북 구미 상담실)' : '📹 1:1 영상 면담 (Jitsi Meet 비공개 룸)'));
+    L.push('상담 방식: ' + (c.method === 'inperson' ? '🤝 직접 대면 면담 (경상북도 상주시 내서면 서원리 544 · 사전 예약제)' : '📹 1:1 영상 면담 (Jitsi Meet 비공개 룸)'));
     L.push('분야·역할: ' + (c.field || '-'));
     L.push('고객: ' + (c.name || '-') + ' / ' + (c.phone || '-') + ' / ' + (c.email || '-'));
     if (c.saju) {

@@ -121,8 +121,8 @@ LD_ORG = {
 META = {
     'index': {
         'title': '지율 (知律 · JIYUL) — 사주팔자·선거관운·대통령운·맞춤 부적·1:1 VIP 면담',
-        'desc': '24절기·60갑자 정밀 만세력으로 보는 사주팔자. 사업·창업운, 합격운, 취업·승진운, 건강운, 재물운, 연애·결혼운, 2027 정미년 신년운세, 선거·관운 99,000원, 대통령·국가리더십 특별관 5,000,000원, 맞춤 디지털 부적 50,000원, 1:1 영상·대면 면담. 6개 언어 내장·100여 개 언어 번역.',
-        'keywords': '지율, JIYUL, 사주팔자, 사주풀이, 만세력, 신년운세, 2027 정미년, 선거사주, 관운, 대통령운, 국가리더십, 부적, 디지털 부적, 합격운, 시험운, 취업운, 승진운, 재물운, 궁합, 오늘의 사주, VIP 면담',
+        'desc': '24절기·60갑자 정밀 만세력으로 보는 사주팔자. 사업·창업운, 합격운, 취업·승진운, 건강운, 재물운, 연애·결혼운, 2027 정미년 신년운세, 선거·관운 99,000원, 대통령·국가리더십 특별관 5,000,000원, 맞춤 디지털 부적 50,000원, 1:1 영상·대면 면담(대면: 경북 상주시 내서면 서원리 544, 사전 예약제 · 임신기도·득자(得子) 기원 & 자녀운 상담). 6개 언어 내장·100여 개 언어 번역.',
+        'keywords': '지율, JIYUL, 사주팔자, 사주풀이, 만세력, 신년운세, 2027 정미년, 선거사주, 관운, 대통령운, 국가리더십, 부적, 디지털 부적, 합격운, 시험운, 취업운, 승진운, 재물운, 궁합, 오늘의 사주, VIP 면담, 임신기도, 득자 기원, 자녀운, 출산 상담, 택일, 상주 사주 상담',
         'path': '',
         'jsonld': [
             {"@context": "https://schema.org", "@type": "WebSite", "name": "지율 (知律 · JIYUL)", "alternateName": ["JIYUL", "지율 사주"], "url": BASE,
@@ -133,7 +133,7 @@ META = {
             {"@context": "https://schema.org", "@type": "Service", "name": "지율 선거·관운·리더십 심층 분석", "provider": LD_ORG, "serviceType": "관운·리더십 분석", "offers": {"@type": "Offer", "price": "99000", "priceCurrency": "KRW", "url": BASE + "reading.html?mode=election"}},
             {"@context": "https://schema.org", "@type": "Service", "name": "지율 대통령·국가리더십 특별관", "provider": LD_ORG, "serviceType": "국가리더십 분석", "offers": {"@type": "Offer", "price": "5000000", "priceCurrency": "KRW", "url": BASE + "presidential.html"}},
             {"@context": "https://schema.org", "@type": "Service", "name": "지율 맞춤 디지털 기원 부적", "provider": LD_ORG, "serviceType": "디지털 부적 콘텐츠", "offers": {"@type": "Offer", "price": "50000", "priceCurrency": "KRW", "url": BASE + "talisman.html"}},
-            {"@context": "https://schema.org", "@type": "Service", "name": "지율 1:1 VIP 영상·대면 면담", "provider": LD_ORG, "serviceType": "1:1 명리 면담", "offers": {"@type": "Offer", "price": "2000000", "priceCurrency": "KRW", "url": BASE + "consultation.html"}}
+            {"@context": "https://schema.org", "@type": "Service", "name": "지율 1:1 VIP 영상·대면 면담", "provider": LD_ORG, "serviceType": "1:1 명리 면담", "location": {"@type": "Place", "name": "지율 1:1 대면 면담실", "address": {"@type": "PostalAddress", "streetAddress": "내서면 서원리 544", "addressLocality": "상주시", "addressRegion": "경상북도", "addressCountry": "KR"}}, "offers": {"@type": "Offer", "price": "2000000", "priceCurrency": "KRW", "url": BASE + "consultation.html"}}
         ],
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/saju-jie-data.js', 'js/saju-lunar-data.js', 'js/saju-engine.js', 'js/saju-content.js', 'js/jiyul-content.js', 'js/jiyul-analysis.js', 'js/home.js'],
     },
@@ -195,10 +195,10 @@ META = {
     },
     'consultation': {
         'title': '1:1 VIP 영상·대면 면담 신청 (기본 200만 원~ · 선결제) — 지율 JIYUL',
-        'desc': '원장님 직접 1:1 영상(Jitsi Meet 비공개 룸)·대면(경북 구미 상담실) 면담. 기본 200만 원~, 선결제 확인 후 일정 확정. 사주 4주 8자와 질문이 원장님 브리핑으로 자동 전달됩니다.',
-        'keywords': '사주 상담, VIP 면담, 영상 면담, 대면 면담, 1:1 상담, 구미 사주 상담',
+        'desc': '원장님 직접 1:1 영상(Jitsi Meet 비공개 룸)·대면(경북 상주시 내서면 서원리 544 · 사전 예약제) 면담. 기본 200만 원~, 선결제 확인 후 일정 확정. 특히 출산·택일·자녀운 상담 · 임신기도·득자(得子) 기원 & 자녀운 상담. 사주 4주 8자와 질문이 원장님 브리핑으로 자동 전달됩니다.',
+        'keywords': '사주 상담, VIP 면담, 영상 면담, 대면 면담, 1:1 상담, 상주 사주 상담, 서원리 544, 임신기도, 득자 기원, 자녀운 상담, 출산 상담, 택일',
         'path': 'consultation.html',
-        'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 1:1 VIP 영상·대면 면담", "url": BASE + "consultation.html", "provider": LD_ORG, "serviceType": "1:1 명리 면담", "offers": {"@type": "Offer", "price": "2000000", "priceCurrency": "KRW"}}],
+        'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 1:1 VIP 영상·대면 면담", "url": BASE + "consultation.html", "provider": LD_ORG, "serviceType": "1:1 명리 면담", "location": {"@type": "Place", "name": "지율 1:1 대면 면담실", "address": {"@type": "PostalAddress", "streetAddress": "내서면 서원리 544", "addressLocality": "상주시", "addressRegion": "경상북도", "addressCountry": "KR"}}, "offers": {"@type": "Offer", "price": "2000000", "priceCurrency": "KRW"}}],
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/saju-jie-data.js', 'js/saju-lunar-data.js', 'js/saju-engine.js', 'js/saju-content.js', 'js/jiyul-content.js', 'js/jiyul-analysis.js', 'js/consultation.js'],
     },
     'privacy': {

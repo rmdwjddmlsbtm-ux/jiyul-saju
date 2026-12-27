@@ -11,6 +11,25 @@
 
   <div class="band band-tight">
     <div class="wrap">
+      <!-- 면담 장소 안내 -->
+      <div class="warn-box" id="csPlaceBox" style="margin-bottom:16px;border-left:4px solid var(--gold-2)">
+        <b data-i18n="cs.place.title">📍 1:1 직접 대면 면담 장소</b>
+        <p style="margin:6px 0 0" data-i18n="cs.place.addr">경상북도 상주시 내서면 서원리 544 (사전 예약제 · 상세 오시는 길은 결제/예약 확정 후 개별 안내)</p>
+        <p style="margin:6px 0 0" data-i18n="cs.place.birth">특히 <b>출산·택일·자녀운 상담</b>은 상주시 내서면 서원리 544에서 1:1 직접 면담으로 진행합니다.</p>
+      </div>
+
+      <!-- 임신기도 · 득자(得子) 기원 & 자녀운 상담 -->
+      <div class="card card-gold-top" id="birthPrayer" style="margin-bottom:16px">
+        <div class="section-head"><span class="section-num" aria-hidden="true">🤍</span><h2 data-i18n="cs.prayer.title">임신기도 · 득자(得子) 기원 &amp; 자녀운 상담</h2></div>
+        <p data-i18n="cs.prayer.lead">아이를 기다리는 부부와 가정을 위해 명리 자녀운 상담과 마음의 평안을 담은 정성 기도(득자 기원 · 임신기도)를 올립니다.</p>
+        <ul style="margin:8px 0 0;padding-left:18px">
+          <li data-i18n="cs.prayer.place">장소: 경상북도 상주시 내서면 서원리 544 (사전 예약제 · 상세 오시는 길은 예약 확정 후 개별 안내)</li>
+          <li data-i18n="cs.prayer.fee">비용: 1:1 직접 면담·특별 상담 기준 — 사전 상담 후 안내 (기본 1:1 VIP 면담 200만 원~)</li>
+          <li data-i18n="cs.prayer.reserve">신청: 아래 '🤝 직접 대면 면담'을 선택하고 분야·역할에 '임신기도·자녀운'을 적어 주세요.</li>
+        </ul>
+        <p class="hint" style="margin-top:8px" data-i18n="cs.prayer.notice">본 기도·상담은 전통 문화·명리 차원의 정성과 마음의 위안을 위한 것이며, 의학적 난임 진료나 임신·출산을 보장하거나 대체하지 않습니다. 의료 상담은 반드시 전문 의료기관과 함께하세요.</p>
+      </div>
+
       <!-- 비로그인 게이트 -->
       <div id="csGate" class="card gate" hidden>
         <div class="gi" aria-hidden="true">🔐</div>
@@ -36,14 +55,15 @@
               <label class="role-card"><input type="radio" name="csMethod" value="video" checked>
                 <span class="rc-in"><strong data-i18n="cs.method.video">📹 1:1 영상 면담</strong><small data-i18n="cs.method.videoD">Jitsi Meet 비공개 룸으로 진행 (링크는 일정 확정 후 발송)</small></span></label>
               <label class="role-card"><input type="radio" name="csMethod" value="inperson">
-                <span class="rc-in"><strong data-i18n="cs.method.inperson">🤝 직접 대면 면담</strong><small data-i18n="cs.method.inpersonD">경북 구미시 형곡로 240 상담실 방문 (예약 후)</small></span></label>
+                <span class="rc-in"><strong data-i18n="cs.method.inperson">🤝 직접 대면 면담</strong><small data-i18n="cs.method.inpersonD">경상북도 상주시 내서면 서원리 544 · 사전 예약제 (상세 오시는 길은 예약 확정 후 개별 안내)</small></span></label>
             </div>
+            <p class="hint" style="margin-top:8px" data-i18n="cs.place.birth">특히 <b>출산·택일·자녀운 상담</b>은 상주시 내서면 서원리 544에서 1:1 직접 면담으로 진행합니다.</p>
 
             <div class="form-grid">
               <div class="field"><label for="csName">신청자 이름</label><input type="text" id="csName" maxlength="30"></div>
               <div class="field"><label for="csPhone" data-i18n="cs.form.phone">연락처</label><input type="tel" id="csPhone" maxlength="20" placeholder="010-0000-0000"></div>
               <div class="field"><label for="csPreferred" data-i18n="cs.form.date">희망 일시</label><input type="datetime-local" id="csPreferred"></div>
-              <div class="field"><label for="csField" data-i18n="cs.form.field">분야·역할</label><input type="text" id="csField" maxlength="80" placeholder="예) 사업·창업운 / 선거·관운 / 대통령·국가리더십 — 출마자"></div>
+              <div class="field"><label for="csField" data-i18n="cs.form.field">분야·역할</label><input type="text" id="csField" maxlength="80" placeholder="예) 사업·창업운 / 선거·관운 / 임신기도·자녀운 / 대통령·국가리더십 — 출마자"></div>
               <div class="field span-2"><label for="csMemo" data-i18n="cs.form.memo">질문 메모</label><textarea id="csMemo" maxlength="1200" data-i18n-placeholder="cs.form.memoPh" placeholder="면담에서 다루어야 할 질문·상황을 자세히 적어 주세요."></textarea></div>
               <div class="field span-2">
                 <label class="check-row" for="csConsentChk"><input type="checkbox" id="csConsentChk"><span><b>[필수] VIP 면담 신청을 위한 개인정보(이름·연락처·사주) 수집·이용 및 환불규정 동의</b> <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">(개인정보처리방침)</a> · <a href="refund.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">(환불규정)</a></span></label>
