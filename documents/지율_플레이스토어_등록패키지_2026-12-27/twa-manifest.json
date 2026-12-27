@@ -1,0 +1,53 @@
+{
+  "packageId": "kr.dangttuk.jiyul",
+  "host": "rmdwjddmlsbtm-ux.github.io",
+  "name": "지율 (知律 · JIYUL)",
+  "launcherName": "지율 知律",
+  "display": "standalone",
+  "themeColor": "#0F1B2D",
+  "themeColorDark": "#0F1B2D",
+  "navigationColor": "#0F1B2D",
+  "navigationColorDark": "#0F1B2D",
+  "navigationDividerColor": "#0F1B2D",
+  "navigationDividerColorDark": "#0F1B2D",
+  "backgroundColor": "#FAF6EE",
+  "enableNotifications": true,
+  "startUrl": "/jiyul-saju/index.html",
+  "iconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/icon-512.png",
+  "maskableIconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/maskable-512.png",
+  "monochromeIconUrl": "",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    { "name": "사주풀이", "shortName": "사주풀이", "url": "/jiyul-saju/reading.html", "chosenIconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/icon-192.png" },
+    { "name": "오늘의 사주", "shortName": "오늘의 사주", "url": "/jiyul-saju/daily.html", "chosenIconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/icon-192.png" },
+    { "name": "대통령·국가리더십 특별관", "shortName": "대통령 특별관", "url": "/jiyul-saju/presidential.html", "chosenIconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/icon-192.png" },
+    { "name": "맞춤 부적", "shortName": "맞춤 부적", "url": "/jiyul-saju/talisman.html", "chosenIconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/icon-192.png" },
+    { "name": "명리 강의실", "shortName": "강의실", "url": "/jiyul-saju/academy.html", "chosenIconUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/icons/icon-192.png" }
+  ],
+  "generatorApp": "jiyul-saju handoff 2026-12-27",
+  "webManifestUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": { "enabled": false },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/",
+  "minSdkVersion": 19,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appBundleVersion": 1,
+  "notes": [
+    "Bubblewrap build 후 생성되는 assetlinks.json을 사이트 .well-known/assetlinks.json 에 커밋해야 주소창 없는 TWA로 열린다.",
+    "빌드 환경에 JDK 17 · Android SDK 가 없어 이 작업에서는 AAB 빌드를 수행하지 않았다 (PWABuilder 대안 있음).",
+    "커스텀 도메인 jiyul.dangttuk.kr 연결 시 host/fullScopeUrl/startUrl/iconUrl 을 새 도메인으로 바꿔 재빌드."
+  ]
+}
