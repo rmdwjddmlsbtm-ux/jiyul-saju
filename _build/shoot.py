@@ -48,7 +48,8 @@ with sync_playwright() as p:
     page.goto(BASE + '/index.html', wait_until='networkidle'); page.wait_for_timeout(500)
     page.screenshot(path=f'{OUT}/01_index_desktop.png', full_page=True)
     check(page.locator('.mandala-core .core-wang').inner_text().strip() == '王', '홈 원반 중앙 「王」 표시')
-    check(page.locator('.mm').count() == 6, '홈 원반 6개 코너 메뉴')
+    check(page.locator('.mm').count() == 7, '홈 원반 7개 코너 메뉴 (2027 신년운세 + 기존 6)')
+    check(page.locator('.hero-cta a').first.get_attribute('href') == 'reading.html?category=newyear', '히어로 첫 CTA = 2027 신년운세')
     check('Naver' not in page.title(), 'title ok')
 
     # ── 2. 사주풀이 (일반) ──

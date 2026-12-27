@@ -23,7 +23,7 @@
     'home.hero.eyebrow': '知律 · 지율 — 2027 정미년, 당신의 때를 읽다',
     'home.hero.h1': '왜 어떤 해는 술술 풀리고, 어떤 해는 막힐까요?', 'home.hero.sub': '흐름을 알면, 결정이 달라집니다.',
     'home.hero.lead': '24절기 정밀 만세력이 짚어 주는 2027 정미년의 기회와 주의할 달. 사업·승진·합격·인연·선거의 때부터 오늘의 일진, 붉은 「王」 낙관 맞춤 부적까지 — 지율에서 먼저 확인하세요.',
-    'home.hero.cta1': '사주 보러 가기', 'home.hero.cta2': '👑 대통령·국가리더십 특별관',
+    'home.hero.cta1': '🐍 2027 신년운세 보기', 'home.hero.cta2': '👑 대통령·국가리더십 특별관',
     'home.hero.p1': '24절기 절입 시각 정밀 만세력', 'home.hero.p2': '6개 언어 내장 · 100여 개 언어 번역',
     'home.hero.p3': '철저한 회원제 · 1:1 영상·대면 면담', 'home.hero.p4': '결제 후 본인 출력 맞춤 부적',
     'home.ladder.eyebrow': 'PRICE LADDER', 'home.ladder.title': '지율 가격표 — 한눈에 보기',
@@ -41,7 +41,7 @@
     'field.health.t': '건강운', 'field.health.d': '오행 편중과 신강·신약으로 보는 체질과 생활 처방.', 'field.health.g': '무료 맛보기 →',
     'field.wealth.t': '재물운', 'field.wealth.d': '재물 그릇과 대운·세운의 재물 흐름, 지키는 법.', 'field.wealth.g': '무료 맛보기 →',
     'field.love.t': '애정·궁합운', 'field.love.d': '애정 성향과 배우자 인연, 궁합 보완 포인트.', 'field.love.g': '무료 맛보기 →',
-    'field.newyear.t': '2027 정미년 신년운세', 'field.newyear.d': '정미(丁未) 세운과 2027년 월별 발복·주의 달력.', 'field.newyear.g': '무료 맛보기 →',
+    'field.newyear.t': '2027 정미년 신년운세', 'field.newyear.d': '정미(丁未) 세운과 2027년 월별 발복·주의 달력, 💰 돈 방향·재물 흐름까지.', 'field.newyear.g': '무료 맛보기 →',
     'home.election.eyebrow': '👑 PREMIUM · ELECTION', 'home.election.title': '선거 · 관운 · 리더십 분석',
     'home.election.lead': '전통 명리학의 관운(官運)·인덕(人德)·시기 흐름·리더십 성향·전략적 주의 시기를 품격 있게 분석합니다.',
     'home.election.p1': '관성(정관·편관) 구조와 관운의 그릇', 'home.election.p2': '인덕(人德)·지지 기반과 조직 장악력',
@@ -170,7 +170,7 @@
     'home.hero.eyebrow': '知律 · JIYUL — Korean Traditional Myeongri Brand',
     'home.hero.h1': 'JIYUL 知律', 'home.hero.sub': 'Saju · Office Fortune · National Leadership · Custom Talisman · 1:1 VIP',
     'home.hero.lead': 'Precise Four Pillars from 24 solar-term ingress times and the 60-cycle calendar: business & startup, career & exams, health, wealth, love & compatibility, and the 2027 Jeongmi New Year outlook. Ask anything.',
-    'home.hero.cta1': 'Read my Saju', 'home.hero.cta2': '👑 Presidency · National Leadership Hall',
+    'home.hero.cta1': '🐍 2027 New Year Fortune', 'home.hero.cta2': '👑 Presidency · National Leadership Hall',
     'home.hero.p1': '24 solar-term precise calendar', 'home.hero.p2': '6 built-in languages · 100+ translated',
     'home.hero.p3': 'Members only · 1:1 video & in-person', 'home.hero.p4': 'Printable custom talisman after payment',
     'home.ladder.eyebrow': 'PRICE LADDER', 'home.ladder.title': 'JIYUL Price Ladder at a Glance',
@@ -188,7 +188,7 @@
     'field.health.t': 'Health', 'field.health.d': 'Constitution and lifestyle guidance from element balance and strength.', 'field.health.g': 'Free preview →',
     'field.wealth.t': 'Wealth', 'field.wealth.d': 'Wealth capacity, Daeun/Sewoon money flow, and how to keep it.', 'field.wealth.g': 'Free preview →',
     'field.love.t': 'Love · Compatibility', 'field.love.d': 'Affection style, spouse fate, and compatibility tips.', 'field.love.g': 'Free preview →',
-    'field.newyear.t': '2027 Jeongmi New Year', 'field.newyear.d': '2027 丁未 Sewoon and the monthly fortune calendar.', 'field.newyear.g': 'Free preview →',
+    'field.newyear.t': '2027 Jeongmi New Year', 'field.newyear.d': '2027 丁未 yearly fortune, monthly calendar, and 💰 money direction & wealth flow.', 'field.newyear.g': 'Free preview →',
     'home.election.eyebrow': '👑 PREMIUM · ELECTION', 'home.election.title': 'Election · Office · Leadership Analysis',
     'home.election.lead': 'A dignified analysis of office fortune (官運), benevolence (人德), timing, leadership style and caution periods.',
     'home.election.p1': 'Office-star structure and capacity for office fortune', 'home.election.p2': 'Benevolence, support base and organizational grip',
@@ -300,7 +300,7 @@
     'home.hero.eyebrow': '知律 · ジユル — 韓国伝統明理ブランド',
     'home.hero.h1': '知律 JIYUL', 'home.hero.sub': '四柱八字・官運・国家リーダーシップ・特製お守り・1:1 VIP面談',
     'home.hero.lead': '24節気の節入時刻と60干支で四柱八柱を精密に算出し、事業・創業運、出世・昇進・試験・官運、健康運、財運、恋愛・相性、2027丁未年の新年運勢を鑑定します。何でもお尋ねください。',
-    'home.hero.cta1': '四柱を見る', 'home.hero.cta2': '👑 大統領・国家リーダーシップ特別館',
+    'home.hero.cta1': '🐍 2027 新年運勢を見る', 'home.hero.cta2': '👑 大統領・国家リーダーシップ特別館',
     'home.hero.p1': '24節気節入時刻の精密暦', 'home.hero.p2': '6言語内蔵・100以上の言語翻訳',
     'home.hero.p3': '会員制・1:1ビデオ・対面面談', 'home.hero.p4': '決済後に自分で印刷する特製お守り',
     'home.ladder.eyebrow': 'PRICE LADDER', 'home.ladder.title': '知律 料金表 — 一目でわかる',
@@ -318,7 +318,7 @@
     'field.health.t': '健康運', 'field.health.d': '五行の偏りと身強・身弱から見る体質と生活の処方。', 'field.health.g': '無料お試し →',
     'field.wealth.t': '財運', 'field.wealth.d': '財の器と大運・歳運の金運の流れ、守り方。', 'field.wealth.g': '無料お試し →',
     'field.love.t': '恋愛・相性運', 'field.love.d': '愛情性向と配偶者の縁、相性の補完ポイント。', 'field.love.g': '無料お試し →',
-    'field.newyear.t': '2027丁未年 新年運勢', 'field.newyear.d': '丁未歳運と2027年の月別開運・注意カレンダー。', 'field.newyear.g': '無料お試し →',
+    'field.newyear.t': '2027丁未年 新年運勢', 'field.newyear.d': '丁未歳運と2027年の月別開運・注意カレンダー、💰 金の方向・財の流れまで。', 'field.newyear.g': '無料お試し →',
     'home.election.eyebrow': '👑 PREMIUM · ELECTION', 'home.election.title': '選挙・官運・リーダーシップ分析',
     'home.election.lead': '伝統明理の官運・人徳・時期の流れ・リーダーシップ性向・戦略的注意時期を品格ある分析で。',
     'home.election.p1': '官星（正官・偏官）構造と官運の器', 'home.election.p2': '人徳・支持基盤と組織掌握力',
@@ -430,7 +430,7 @@
     'home.hero.eyebrow': '知律 · JIYUL — 韩国传统命理品牌',
     'home.hero.h1': '知律 JIYUL', 'home.hero.sub': '四柱八字 · 官运 · 国家领导力 · 定制符箓 · 1:1 VIP面谈',
     'home.hero.lead': '以24节气的交节时刻与60干支精确排出四柱八字，解读事业·创业运、仕途·升迁·考试·官运、健康运、财运、爱情·合婚运与2027丁未年新年运势。什么都可以问。',
-    'home.hero.cta1': '查看我的八字', 'home.hero.cta2': '👑 总统·国家领导力特别馆',
+    'home.hero.cta1': '🐍 查看 2027 新年运势', 'home.hero.cta2': '👑 总统·国家领导力特别馆',
     'home.hero.p1': '24节气交节时刻精确历法', 'home.hero.p2': '内置6种语言 · 100+语言翻译',
     'home.hero.p3': '会员制 · 1:1视频/面对面面谈', 'home.hero.p4': '付款后自行打印的定制符箓',
     'home.ladder.eyebrow': 'PRICE LADDER', 'home.ladder.title': '知律价格阶梯一览',
@@ -448,7 +448,7 @@
     'field.health.t': '健康运', 'field.health.d': '由五行偏旺与身强身弱看体质与生活调理。', 'field.health.g': '免费预览 →',
     'field.wealth.t': '财运', 'field.wealth.d': '财富容量、大运流年的钱财走势与守财之道。', 'field.wealth.g': '免费预览 →',
     'field.love.t': '爱情·合婚运', 'field.love.d': '感情特质、配偶缘分与合婚互补要点。', 'field.love.g': '免费预览 →',
-    'field.newyear.t': '2027丁未年新年运势', 'field.newyear.d': '丁未流年与2027年月度开运·注意日历。', 'field.newyear.g': '免费预览 →',
+    'field.newyear.t': '2027丁未年新年运势', 'field.newyear.d': '丁未流年与2027年月度开运·注意日历，含 💰 金钱方向·财运流向。', 'field.newyear.g': '免费预览 →',
     'home.election.eyebrow': '👑 PREMIUM · ELECTION', 'home.election.title': '选举 · 官运 · 领导力分析',
     'home.election.lead': '以传统命理的官运、人德、时机走势、领导力特质与策略性注意期为骨，作出有品位的分析。',
     'home.election.p1': '官星（正官·偏官）结构与官运容量', 'home.election.p2': '人德·支持基础与组织掌控力',
@@ -560,7 +560,7 @@
     'home.hero.eyebrow': '知律 · JIYUL — Thương hiệu mệnh lý truyền thống Hàn Quốc',
     'home.hero.h1': 'JIYUL 知律', 'home.hero.sub': 'Tứ Trụ · Vận công danh · Lãnh đạo quốc gia · Bùa cá nhân · Tư vấn VIP 1:1',
     'home.hero.lead': 'Tính chính xác Tứ Trụ theo thời khắc 24 tiết khí và lịch 60 Can Chi: vận sự nghiệp–khởi nghiệp, thăng tiến–thi cử–công danh, sức khỏe, tài lộc, tình duyên–hợp tuổi và vận năm 2027 Đinh Mùi. Hỏi bất cứ điều gì.',
-    'home.hero.cta1': 'Xem Tứ Trụ', 'home.hero.cta2': '👑 Điện Tổng thống · Lãnh đạo quốc gia',
+    'home.hero.cta1': '🐍 Xem vận năm 2027', 'home.hero.cta2': '👑 Điện Tổng thống · Lãnh đạo quốc gia',
     'home.hero.p1': 'Lịch vạn niên chính xác theo 24 tiết', 'home.hero.p2': '6 ngôn ngữ tích hợp · 100+ ngôn ngữ dịch',
     'home.hero.p3': 'Hội viên · Tư vấn video/trực tiếp 1:1', 'home.hero.p4': 'Bùa cá nhân tự in sau khi thanh toán',
     'home.ladder.eyebrow': 'PRICE LADDER', 'home.ladder.title': 'Bảng giá JIYUL — nhìn một lần',
@@ -578,7 +578,7 @@
     'field.health.t': 'Sức khỏe', 'field.health.d': 'Thể chất và cách điều dưỡng từ độ lệch Ngũ hành, thân vượng–nhược.', 'field.health.g': 'Xem miễn phí →',
     'field.wealth.t': 'Tài lộc', 'field.wealth.d': 'Dung lượng tài lộc, dòng tiền Đại vận/Lưu niên, cách giữ của.', 'field.wealth.g': 'Xem miễn phí →',
     'field.love.t': 'Tình duyên · Hợp tuổi', 'field.love.d': 'Thiên hướng tình cảm, duyên vợ/chồng, điểm bù trừ hợp tuổi.', 'field.love.g': 'Xem miễn phí →',
-    'field.newyear.t': 'Vận năm 2027 Đinh Mùi', 'field.newyear.d': 'Lưu niên Đinh Mùi và lịch tháng khai vận – lưu ý 2027.', 'field.newyear.g': 'Xem miễn phí →',
+    'field.newyear.t': 'Vận năm 2027 Đinh Mùi', 'field.newyear.d': 'Lưu niên Đinh Mùi, lịch tháng khai vận – lưu ý 2027, kèm 💰 hướng tiền·dòng tài lộc.', 'field.newyear.g': 'Xem miễn phí →',
     'home.election.eyebrow': '👑 PREMIUM · ELECTION', 'home.election.title': 'Bầu cử · Công danh · Phân tích lãnh đạo',
     'home.election.lead': 'Phân tích trang nhã vận công danh (官運), đức nhân (人德), thời vận, phong cách lãnh đạo và giai đoạn cần thận trọng.',
     'home.election.p1': 'Cấu trúc sao Quan (Chính Quan · Thiên Quan) và dung lượng công danh', 'home.election.p2': 'Đức nhân · nền tảng ủng hộ và khả năng nắm tổ chức',
@@ -690,7 +690,7 @@
     'home.hero.eyebrow': '知律 · JIYUL — แบรนด์โหราศาสตร์เกาหลีโบราณ',
     'home.hero.h1': 'JIYUL 知律', 'home.hero.sub': 'สี่เสาหลัก · วาสนาราชการ · ภาวะผู้นำระดับชาติ · ยันต์เฉพาะ · ปรึกษา VIP 1:1',
     'home.hero.lead': 'คำนวณสี่เสาหลักอย่างแม่นยำจากเวลาก้าวของ 24 ฤดูกาลและรอบ 60 ก้านกิ่ง: ธุรกิจ–สตาร์ทอัพ, ความก้าวหน้า–สอบ–ข้าราชการ, สุขภาพ, ทรัพย์, ความรัก–คู่สมพงษ์ และดวงปี 2027 ติ่งเหมย ถามได้ทุกเรื่อง',
-    'home.hero.cta1': 'ดูดวงของฉัน', 'home.hero.cta2': '👑 ห้องพิเศษประธานาธิบดี · ภาวะผู้นำระดับชาติ',
+    'home.hero.cta1': '🐍 ดูดวงปี 2027', 'home.hero.cta2': '👑 ห้องพิเศษประธานาธิบดี · ภาวะผู้นำระดับชาติ',
     'home.hero.p1': 'ปฏิทินพันปีแม่นยำตาม 24 ฤดูกาล', 'home.hero.p2': '6 ภาษาติดตั้งในตัว · แปล 100+ ภาษา',
     'home.hero.p3': 'ระบบสมาชิก · ปรึกษาวิดีโอ/พบหน้า 1:1', 'home.hero.p4': 'ยันต์เฉพาะสั่งพิมพ์เองหลังชำระเงิน',
     'home.ladder.eyebrow': 'PRICE LADDER', 'home.ladder.title': 'ตารางราคา JIYUL — ดูในครั้งเดียว',
@@ -708,7 +708,7 @@
     'field.health.t': 'สุขภาพ', 'field.health.d': 'ธาตุร่างและธาตุสมดุล บอกวิธีดูแลร่างกายและชีวิต', 'field.health.g': 'ดูฟรี →',
     'field.wealth.t': 'ทรัพย์สิน', 'field.wealth.d': 'ความจุทรัพย์ กระแสเงินดาวจร–ปีจร และวิธีรักษาทรัพย์', 'field.wealth.g': 'ดูฟรี →',
     'field.love.t': 'ความรัก · คู่สมพงษ์', 'field.love.d': 'แนวโน้มความรัก คู่ชีวิต จุดเสริมสมพงษ์', 'field.love.g': 'ดูฟรี →',
-    'field.newyear.t': 'ดวงปี 2027 ติ่งเหมย', 'field.newyear.d': 'ปีจรติ่งเหมยและปฏิทินรายเดือน 2027', 'field.newyear.g': 'ดูฟรี →',
+    'field.newyear.t': 'ดวงปี 2027 ติ่งเหมย', 'field.newyear.d': 'ปีจรติ่งเหมย ปฏิทินรายเดือน 2027 และ 💰 ทิศทางเงิน·กระแสทรัพย์', 'field.newyear.g': 'ดูฟรี →',
     'home.election.eyebrow': '👑 PREMIUM · ELECTION', 'home.election.title': 'วิเคราะห์การเลือกตั้ง · วาสนาราชการ · ภาวะผู้นำ',
     'home.election.lead': 'วิเคราะห์อย่างมีเกียรติถึงวาสนาข้าราชการ (官運) บุญบารมี (人德) จังหวะเวลา แนวโน้มผู้นำ และช่วงเวลาที่ต้องระวัง',
     'home.election.p1': 'โครงสร้างดาวราชการ (正官·偏官) และความจุวาสนาราชการ', 'home.election.p2': 'บุญบารมี ฐานผู้สนับสนุน และการควบคุมองค์กร',
@@ -811,6 +811,21 @@
   // 추가 라벨 (구축 중 확장된 메뉴·버튼)
   I18N.ko['nav.academy'] = '🎓 명리 강의실'; I18N.en['nav.academy'] = '🎓 Academy'; I18N.ja['nav.academy'] = '🎓 命理教室'; I18N.zh['nav.academy'] = '🎓 命理课堂'; I18N.vi['nav.academy'] = '🎓 Lớp học mệnh lý'; I18N.th['nav.academy'] = '🎓 ห้องเรียนโหราศาสตร์';
   I18N.ko['nav.daily'] = '☀️ 오늘의 사주'; I18N.en['nav.daily'] = '☀️ Today\'s Saju'; I18N.ja['nav.daily'] = '☀️ 今日の運勢'; I18N.zh['nav.daily'] = '☀️ 今日运势'; I18N.vi['nav.daily'] = '☀️ Hôm nay'; I18N.th['nav.daily'] = '☀️ วันนี้';
+
+  /* ── 2026-12-27 2027 정미년 신년운세 최우선 노출 · 돈 방향 가이드 6개 언어 ── */
+  I18N.ko['nav.newyear'] = '🐍 2027 신년운세'; I18N.en['nav.newyear'] = '🐍 2027 New Year'; I18N.ja['nav.newyear'] = '🐍 2027 新年運勢'; I18N.zh['nav.newyear'] = '🐍 2027 新年运势'; I18N.vi['nav.newyear'] = '🐍 Vận năm 2027'; I18N.th['nav.newyear'] = '🐍 ดวงปี 2027';
+  I18N.ko['home.hero.ctaSaju'] = '사주 보러 가기'; I18N.en['home.hero.ctaSaju'] = 'Read my Saju'; I18N.ja['home.hero.ctaSaju'] = '四柱を見る'; I18N.zh['home.hero.ctaSaju'] = '查看我的八字'; I18N.vi['home.hero.ctaSaju'] = 'Xem Tứ Trụ'; I18N.th['home.hero.ctaSaju'] = 'ดูดวงของฉัน';
+  I18N.ko['home.hero.nyNote'] = '🐍 2027 정미년 신년운세 — 총운부터 💰 돈 방향·재물 흐름까지 무료 맛보기'; I18N.en['home.hero.nyNote'] = '🐍 2027 Jeongmi New Year — free preview from yearly outlook to 💰 money direction & wealth flow'; I18N.ja['home.hero.nyNote'] = '🐍 2027 丁未年 新年運勢 — 総運から 💰 金の方向・財の流れまで無料お試し'; I18N.zh['home.hero.nyNote'] = '🐍 2027 丁未年新年运势 — 从总运到 💰 金钱方向·财运流向，免费预览'; I18N.vi['home.hero.nyNote'] = '🐍 Vận năm 2027 Đinh Mùi — từ tổng vận đến 💰 hướng tiền·dòng tài lộc, xem miễn phí'; I18N.th['home.hero.nyNote'] = '🐍 ดวงปี 2027 ติ่งเหมย — ตั้งแต่ภาพรวมถึง 💰 ทิศทางเงิน·กระแสทรัพย์ ดูฟรี';
+  I18N.ko['home.newyear.eyebrow'] = '🐍 FIRST CHECK · 2027 정미년 신년운세'; I18N.en['home.newyear.eyebrow'] = '🐍 FIRST CHECK · 2027 Jeongmi New Year'; I18N.ja['home.newyear.eyebrow'] = '🐍 FIRST CHECK · 2027 丁未年 新年運勢'; I18N.zh['home.newyear.eyebrow'] = '🐍 FIRST CHECK · 2027 丁未年新年运势'; I18N.vi['home.newyear.eyebrow'] = '🐍 FIRST CHECK · Vận năm 2027 Đinh Mùi'; I18N.th['home.newyear.eyebrow'] = '🐍 FIRST CHECK · ดวงปี 2027 ติ่งเหมย';
+  I18N.ko['home.newyear.title'] = '2027 정미년 신년운세 — 돈 방향·재물 흐름까지 먼저 확인하세요'; I18N.en['home.newyear.title'] = '2027 Jeongmi New Year Fortune — money direction & wealth flow first'; I18N.ja['home.newyear.title'] = '2027 丁未年 新年運勢 — 金の方向・財の流れまでまず確認'; I18N.zh['home.newyear.title'] = '2027 丁未年新年运势 — 先看金钱方向·财运流向'; I18N.vi['home.newyear.title'] = 'Vận năm 2027 Đinh Mùi — xem hướng tiền · dòng tài lộc trước tiên'; I18N.th['home.newyear.title'] = 'ดวงปี 2027 ติ่งเหมย — ดูทิศทางเงิน·กระแสทรัพย์ก่อนเลย';
+  I18N.ko['home.newyear.lead'] = '2027 정미년(丁未)은 천간 丁火와 지지 未土가 함께 오는 해입니다. 생년월일만 넣으면 내 일간(日干) 기준 2027 총운, 💰 돈이 모이는 방향, 돈이 들어오기 좋은 달·조심할 달, 나에게 맞는 돈 버는 방식(정재형·편재형)까지 무료 맛보기로 바로 보여 드립니다.'; I18N.en['home.newyear.lead'] = '2027 Jeongmi (丁未) brings the 丁 Fire stem and 未 Earth branch together. Enter your birth date to see your 2027 outlook by day master, 💰 the direction where money gathers, good and caution months, and your suited earning style (regular vs. opportunity income) in a free preview.'; I18N.ja['home.newyear.lead'] = '2027 丁未年は天干 丁火と地支 未土が巡る年です。生年月日を入れるだけで、日干別の2027年総運、💰 金が集まる方角、金が入りやすい月・注意する月、あなたに合う稼ぎ方（正財型・偏財型）まで無料お試しで表示します。'; I18N.zh['home.newyear.lead'] = '2027 丁未年是天干 丁火与地支 未土相逢之年。只需输入出生日期，即可按日干查看 2027 年总运、💰 金钱汇聚的方向、得财与需留意的月份、适合你的赚钱方式（正财型·偏财型）免费预览。'; I18N.vi['home.newyear.lead'] = 'Năm 2027 Đinh Mùi có thiên can 丁 Hỏa và địa chi 未 Thổ. Chỉ cần nhập ngày sinh để xem tổng vận 2027 theo nhật chủ, 💰 hướng tiền hội tụ, tháng tốt và tháng cần đề phòng, cách kiếm tiền phù hợp (Chính Tài · Thiên Tài) trong bản xem miễn phí.'; I18N.th['home.newyear.lead'] = 'ปี 2027 ติ่งเหมยมีฟ้าก้าน 丁 ไฟ และดินกิ่ง 未 ดินมาบรรจบกัน กรอกวันเกิดอย่างเดียวก็ดูภาพรวมปี 2027 ตามวันเกิด, 💰 ทิศที่เงินมารวม, เดือนที่เงินเข้าและเดือนที่ควรระวัง, วิธีหาเงินที่เหมาะกับคุณ (แบบโฉวไชย์·เพียนไชย์) ได้ฟรี';
+  I18N.ko['home.newyear.p1'] = '일간 10종별 2027 정미년 세운 총평'; I18N.en['home.newyear.p1'] = '2027 Jeongmi yearly outlook for all 10 day masters'; I18N.ja['home.newyear.p1'] = '日干10種別 2027 丁未年の運勢総評'; I18N.zh['home.newyear.p1'] = '日干十种 2027 丁未年流年总评'; I18N.vi['home.newyear.p1'] = 'Tổng vận năm 2027 Đinh Mùi theo 10 nhật chủ'; I18N.th['home.newyear.p1'] = 'ภาพรวมดวงปี 2027 ติ่งเหมย แยกตามวันเกิด 10 ชนิด';
+  I18N.ko['home.newyear.p2'] = '💰 돈 방향·재물 흐름 가이드 — 모이는 방향·좋은 달·주의 달·돈 버는 방식·현실 재무 팁'; I18N.en['home.newyear.p2'] = '💰 Money direction & wealth flow guide — direction, good/caution months, earning style, practical finance tips'; I18N.ja['home.newyear.p2'] = '💰 金の方向・財の流れガイド — 方角・良い月・注意月・稼ぎ方・現実的な財務のヒント'; I18N.zh['home.newyear.p2'] = '💰 金钱方向·财运流向指南 — 方位·吉月·注意月·赚钱方式·现实财务建议'; I18N.vi['home.newyear.p2'] = '💰 Hướng tiền·dòng tài lộc — hướng, tháng tốt, tháng cần đề phòng, cách kiếm tiền, lời khuyên tài chính thực tế'; I18N.th['home.newyear.p2'] = '💰 คู่มือทิศทางเงิน·กระแสทรัพย์ — ทิศ เดือนดี เดือนระวัง วิธีหาเงิน เคล็ดลับการเงินจริง';
+  I18N.ko['home.newyear.p3'] = '2027년 월별 발복·주의 달력 (24절기 절입 시각 기준)'; I18N.en['home.newyear.p3'] = '2027 monthly fortune calendar (based on 24 solar-term ingress times)'; I18N.ja['home.newyear.p3'] = '2027年の月別開運・注意カレンダー（24節気の節入時刻基準）'; I18N.zh['home.newyear.p3'] = '2027 年月度开运·注意日历（按24节气交节时刻）'; I18N.vi['home.newyear.p3'] = 'Lịch vận tháng 2027 (theo thời khắc tiết khí 24 tiết)'; I18N.th['home.newyear.p3'] = 'ปฏิทินรายเดือนปี 2027 (ตามเวลาก้าว 24 ฤดูกาล)';
+  I18N.ko['home.newyear.p4'] = '무료 맛보기 → 상세 리포트 5,000원'; I18N.en['home.newyear.p4'] = 'Free preview → detailed report 5,000 KRW'; I18N.ja['home.newyear.p4'] = '無料お試し → 詳細レポート 5,000ウォン'; I18N.zh['home.newyear.p4'] = '免费预览 → 详细报告 5,000 韩元'; I18N.vi['home.newyear.p4'] = 'Xem miễn phí → Báo cáo chi tiết 5.000 KRW'; I18N.th['home.newyear.p4'] = 'ดูฟรี → รายงานละเอียด 5,000 วอน';
+  I18N.ko['home.newyear.cta'] = '🐍 2027 신년운세 보기'; I18N.en['home.newyear.cta'] = '🐍 2027 New Year Fortune'; I18N.ja['home.newyear.cta'] = '🐍 2027 新年運勢を見る'; I18N.zh['home.newyear.cta'] = '🐍 查看 2027 新年运势'; I18N.vi['home.newyear.cta'] = '🐍 Xem vận năm 2027'; I18N.th['home.newyear.cta'] = '🐍 ดูดวงปี 2027';
+  I18N.ko['home.newyear.cta2'] = '2027 세운 읽는 법 · 명리 강의실'; I18N.en['home.newyear.cta2'] = 'How to read 2027 fortune · Academy'; I18N.ja['home.newyear.cta2'] = '2027 歳運の読み方 · 命理教室'; I18N.zh['home.newyear.cta2'] = '2027 流年读法 · 命理课堂'; I18N.vi['home.newyear.cta2'] = 'Cách đọc vận năm 2027 · Lớp học mệnh lý'; I18N.th['home.newyear.cta2'] = 'วิธีอ่านดวงปี 2027 · ห้องเรียนโหราศาสตร์';
+  I18N.ko['home.newyear.legal'] = '※ 2027 신년운세와 돈 방향 가이드는 전통 명리학 기반 문화·상담 참고 콘텐츠이며, 금융·투자 자문이나 원금·수익 보장이 아닙니다. 큰 금액의 계약·투자는 반드시 본인 판단과 전문가 상담을 거치세요.'; I18N.en['home.newyear.legal'] = '※ The 2027 outlook and money direction guide are traditional myeongri reference content, not financial or investment advice or a guarantee of principal or returns. Consult yourself and a professional before any large contract or investment.'; I18N.ja['home.newyear.legal'] = '※ 2027 新年運勢と金の方向ガイドは伝統的な明理に基づく文化・相談参考コンテンツであり、金融・投資助言や元本・収益保証ではありません。大きな契約・投資の前にはご自身の判断と専門家の相談をお勧めします。'; I18N.zh['home.newyear.legal'] = '※ 2027 新年运势与金钱方向指南属传统命理文化·咨询参考内容，并非金融·投资建议，也不保证本金或收益。大额签约·投资前请以本人判断并咨询专业人士。'; I18N.vi['home.newyear.legal'] = '※ Vận năm 2027 và hướng dẫn hướng tiền là nội dung tham khảo văn hóa theo mệnh lý truyền thống, không phải tư vấn tài chính·đầu tư và không bảo đảm vốn hay lợi nhuận. Hợp đồng·đầu tư số tiền lớn hãy tự quyết định và tham khảo chuyên gia.'; I18N.th['home.newyear.legal'] = '※ ดวงปี 2027 และคู่มือทิศทางเงินเป็นเนื้อหาอ้างอิงวัฒนธรรมตามโหราศาสตร์โบราณ ไม่ใช่คำแนะนำการเงิน·การลงทุน และไม่รับประกันเงินต้นหรือผลตอบแทน ก่อนทำสัญญา·ลงทุนจำนวนมาก ควรตัดสินใจเองและปรึกษาผู้เชี่ยวชาญ';
   I18N.ko['common.print'] = '🖨 인쇄 / PDF 저장'; I18N.en['common.print'] = '🖨 Print / Save PDF'; I18N.ja['common.print'] = '🖨 印刷 / PDF保存'; I18N.zh['common.print'] = '🖨 打印 / 保存PDF'; I18N.vi['common.print'] = '🖨 In / Lưu PDF'; I18N.th['common.print'] = '🖨 พิมพ์ / บันทึก PDF';
   I18N.ko['common.consent'] = '[필수] 상담·풀이 기록 저장 및 개인정보 수집·이용 동의'; I18N.en['common.consent'] = '[Required] Consent to save reading records and collect/use personal information'; I18N.ja['common.consent'] = '【必須】相談・鑑定記録の保存および個人情報の収集・利用に同意'; I18N.zh['common.consent'] = '【必选】同意保存咨询·解读记录及收集使用个人信息'; I18N.vi['common.consent'] = '[Bắt buộc] Đồng ý lưu lịch sử xem và thu thập/sử dụng thông tin cá nhân'; I18N.th['common.consent'] = '[จำเป็น] ยินยอมบันทึกประวัติการดูและเก็บ/ใช้ข้อมูลส่วนบุคคล';
 

@@ -66,6 +66,17 @@
     };
   }
 
+  /* ── 2027 정미년 신년운세 배너·돈 방향 미리보기 표시 동기화 ── */
+  function syncNewyearUI() {
+    var isNY = state.mode !== 'election' && state.category === 'newyear';
+    var b = $('newyearBanner');
+    if (b) b.hidden = !isNY;
+    if (!isNY) {
+      var mp = $('moneyGuidePreview');
+      if (mp) { mp.hidden = true; mp.innerHTML = ''; }
+    }
+  }
+
   function applyQuery() {
     var q = J.query();
     if (q.mode === 'election') state.mode = 'election';
@@ -73,8 +84,10 @@
       if (q.category === 'election') state.mode = 'election';
       else state.category = q.category;
     }
+    if (q.mode === 'newyear' && state.mode !== 'election') state.category = 'newyear';
     if (state.mode === 'election') state.category = 'election';
     $('modeBanner').hidden = state.mode !== 'election';
+    syncNewyearUI();
     $('categorySel').value = state.category;
     $('categorySel').disabled = state.mode === 'election';
     $('categoryField').hidden = state.mode === 'election';
@@ -160,6 +173,15 @@
     } else { ep.hidden = true; ep.innerHTML = ''; }
 
     $('scoreBox').innerHTML = scoreBoxHTML(r, cat, mode);
+
+    // 2027 신년운세 — 💰 돈 방향·재물 흐름 미리보기 (무료)
+    var mp = $('moneyGuidePreview');
+    if (mp) {
+      if (mode !== 'election' && cat === 'newyear' && JA.moneyGuidePreviewHTML) {
+        mp.innerHTML = JA.moneyGuidePreviewHTML(r);
+        mp.hidden = false;
+      } else { mp.hidden = true; mp.innerHTML = ''; }
+    }
 
     // 상세 리포트
     var secs = mode === 'election' ? JA.buildElectionReport(r) : JA.buildReport(r, cat);
@@ -362,12 +384,13 @@
       state.category = $('categorySel').value;
       if (state.category === 'election') { state.mode = 'election'; $('modeBanner').hidden = false; $('categoryField').hidden = true; }
       else { state.mode = 'general'; $('modeBanner').hidden = true; }
+      syncNewyearUI();
     });
     $('sajuForm').addEventListener('submit', submitForm);
     $('resetBtn').addEventListener('click', function () {
       $('result').hidden = true; state.result = null; state.input = null;
       $('formMsg').textContent = ''; $('formMsg').className = 'form-msg';
-      if (window.history && history.replaceState) history.replaceState(null, '', location.pathname + (state.mode === 'election' ? '?mode=election' : ''));
+      if (window.history && history.replaceState) history.replaceState(null, '', location.pathname + (state.mode === 'election' ? '?mode=election' : (state.category === 'newyear' ? '?category=newyear' : '')));
       $('formCard').scrollIntoView({ behavior: 'smooth' });
     });
     $('paywallBtn').addEventListener('click', onPaywall);

@@ -276,6 +276,112 @@
     return { good: g, bad: b };
   }
 
+  /* ═════════ 2027 정미년 돈 방향 · 재물 흐름 가이드 (신년운세 전용 참고 콘텐츠) ═════════ */
+  var ELEM_SEASON = ['봄(2~4월)', '여름(5~7월)', '환절기(계절 끝 무렵)', '가을(8~10월)', '겨울(11~1월)'];
+  var DIR_NOTE = {
+    0: '동쪽은 성장·시작의 기운입니다. 새 고객·새 판로·새 계약처럼 일을 처음 여는 자리에 참고하세요.',
+    1: '남쪽은 활기·표현·홍보의 기운입니다. 눈에 띄는 홍보물·발표·전시·판매대처럼 사람의 시선을 끄는 자리에 참고하세요.',
+    2: '중앙(남서·북동)은 안정·신뢰·축적의 기운입니다. 매장·사무실의 중심 자리와 꾸준히 쌓는 장부·저축에 참고하세요.',
+    3: '서쪽은 결실·정리·계약의 기운입니다. 계약·정산·자격·연금처럼 마무리해 남기는 일에 참고하세요.',
+    4: '북쪽은 지혜·이동·유통의 기운입니다. 이동·유통·온라인·상담처럼 정보가 오가는 일에 참고하세요.'
+  };
+  var MONEY_LEGAL = '※ 이 가이드는 금융·투자 자문, 원금·수익 보장이 아니며 전통 명리학 기반 참고 정보입니다. 큰 금액의 계약·투자는 반드시 본인 판단과 전문가 상담을 거치세요.';
+
+  JA.moneyGuide = function (r) {
+    var de = r.dayMaster.element;            // 0목 1화 2토 3금 4수
+    var wealthElem = (de + 2) % 5;            // 내가 극하는 오행 = 재성(財星)
+    var W = C.ELEM[wealthElem];
+    var L = r.lucky;
+    var tgc = r.tenGodCounts || {};
+    var jeong = tgc['정재'] || 0, pyeon = tgc['편재'] || 0;
+    var jae = jeong + pyeon;
+    var sik = (tgc['식신'] || 0) + (tgc['상관'] || 0);
+    var bi = (tgc['비견'] || 0) + (tgc['겁재'] || 0);
+    var gb = goodBadMonths(r, 'wealth');
+    var elemMonths = r.monthly.filter(function (m) { return m.branchElem === wealthElem; }).map(function (m) { return m.month + '월(' + m.hanja + ')'; });
+    var ss = r.sewoon ? r.sewoon.tenGodStem : '';
+    var ssIra = ['식신', '상관', '편관', '정관', '정인', '편인', '비견'].indexOf(ss) >= 0 ? '이라' : '라';
+    var sewoonNote = ['정재', '편재', '식신'].indexOf(ss) >= 0
+      ? '2027 정미년 세운 천간이 ' + ss + ssIra + ' 재물을 만드는 흐름이 한 해 내내 받쳐 줍니다.'
+      : (['겁재', '상관', '편관'].indexOf(ss) >= 0
+        ? '2027 정미년 세운 천간이 ' + ss + ssIra + ' 지출·경쟁·변동의 기운이 함께 옵니다. 수입을 지키는 데 더 신경 쓰세요.'
+        : '2027 정미년 세운 천간이 ' + ss + ssIra + ' 재물은 급하게 늘리기보다 기반을 다지는 흐름입니다.');
+
+    var dirText = '재성(財星)은 내가 극하는 오행으로, 일간 ' + r.dayMaster.hanja + '(' + r.dayMaster.ko + '·' + r.dayMaster.elemKo + ') 기준 ' + W.hanja + '(' + W.ko + ')입니다. 재물이 모이는 방향은 ' + W.direction + '입니다. ' + DIR_NOTE[wealthElem];
+    var luckyText = '보완 오행 ' + L.elemHanja + '(' + L.elemKo + ') — ' + L.direction + ' 방향, ' + L.color + ', 숫자 ' + L.numbers + '. 지갑·장부·업무 자리에 상징적으로 두면 마음을 다잡는 데 도움이 됩니다.';
+
+    var seasonText = '재물의 계절은 ' + W.ko + ' 기운의 ' + ELEM_SEASON[wealthElem] + '입니다. 2027년 월운(24절기 절입 기준)에서 돈이 들어오기 좋은 달은 ' +
+      (gb.good.length ? gb.good.join(', ') : '뚜렷하게 두드러지는 달이 없어 준비·정리의 달로 보세요') + '입니다.' +
+      (elemMonths.length ? ' 그중 재성 오행(' + W.hanja + ')이 드는 달은 ' + elemMonths.join(', ') + '입니다.' : '') + ' ' + sewoonNote;
+
+    var cautionText = '2027년 월운에서 지출·투자에 조심할 달은 ' +
+      (gb.bad.length ? gb.bad.join(', ') : '없음') + '입니다. 이 달에는 큰 지출·보증·충동 투자·동업 분쟁을 경계하고, 계약은 하루 묵혀 다시 읽어 보세요.' +
+      (bi >= 2 ? ' 원국에 비겁(비견·겁재)이 ' + bi + '개로 지출·경쟁의 힘이 있어 더 신경 쓰면 좋습니다.' : '');
+
+    var styleLabel, styleText;
+    if (jae === 0) {
+      styleLabel = '식상·관성형 — 실력·자격·직장으로 쌓는 방식';
+      styleText = '원국에 재성이 겉으로 드러나지 않았습니다. 이럴 때는 돈을 직접 좇기보다 식상 ' + sik + '개(실력·표현·기술)와 인성·관성(자격·직장·신뢰)을 쌓아 수입이 따라오게 만드는 방식이 잘 맞습니다.';
+    } else if (pyeon > jeong) {
+      styleLabel = '편재형 — 사업·유통·영업';
+      styleText = '편재 ' + pyeon + '개(정재 ' + jeong + '개)로 편재가 더 두텁습니다. 사업·유통·영업·중개·콘텐츠 판매처럼 기회를 잡아 회전하는 방식이 잘 맞습니다. 큰 한 건보다 작은 거래를 자주 성사시키는 쪽이 유리합니다.';
+    } else if (jeong > pyeon) {
+      styleLabel = '정재형 — 안정·근로·임대';
+      styleText = '정재 ' + jeong + '개(편재 ' + pyeon + '개)로 정재가 더 두텁습니다. 급여·전문직·자격·강의·임대처럼 한 번 세운 구조에서 반복 수입이 나오는 안정형 방식이 잘 맞습니다.';
+    } else {
+      styleLabel = '정재·편재 균형형 — 고정 수입 + 기회 수입';
+      styleText = '정재와 편재가 함께 있어(각 ' + jeong + '개) 한 손엔 고정 수입, 다른 손엔 기회 수입을 두는 복수 수입원 구조가 잘 맞습니다.';
+    }
+    if (r.strength.label === '신강') styleText += ' 일간이 강한 편이라 재성을 감당할 힘이 있어 수입 구조를 넓히는 쪽이 유리합니다.';
+    else if (r.strength.label === '신약') styleText += ' 일간이 약한 편이라 무리한 확장·큰 빚·보증은 피하고, 체력이 받쳐 주는 범위에서 수입을 늘리세요.';
+    else styleText += ' 일간과 재성이 균형을 이뤄 안정적으로 키우기 좋습니다.';
+    if (bi >= 2) styleText += ' 비겁이 ' + bi + '개라 동업·보증·대여는 반드시 서면으로 범위와 기간을 정하세요.';
+
+    var tips = [
+      '수입이 들어오면 먼저 10~20%를 자동이체·적립식으로 떼어 두세요. 먼저 떼는 저축이 가장 확실한 재물 처방입니다.',
+      '돈이 들어오기 좋은 달(' + (gb.good.slice(0, 4).join(', ') || '—') + ')에 계약·정산·영업·지원서 접수를 몰아 두세요.',
+      '지출·투자 조심할 달(' + (gb.bad.slice(0, 4).join(', ') || '—') + ')에는 큰 지출·보증·충동 투자를 미루고 하루 묵혀 결정하세요.',
+      '보증·동업·대여는 서면으로 범위와 기간을 정하고, 변동성 큰 투자는 여유자금의 일부로만 한정하세요.',
+      '보완 오행 ' + L.elemKo + '의 색(' + L.color + ')·방위(' + L.direction + ')·숫자(' + L.numbers + ')를 지갑·장부에 상징적으로 두면 마음을 다잡는 데 도움이 됩니다.'
+    ];
+
+    return {
+      wealthElem: wealthElem, wealthHanja: W.hanja, wealthKo: W.ko, wealthDir: W.direction,
+      dirText: dirText, luckyDir: L.direction, luckyElemKo: L.elemKo, luckyText: luckyText,
+      seasonText: seasonText, cautionText: cautionText,
+      goodMonths: gb.good, badMonths: gb.bad,
+      styleLabel: styleLabel, styleText: styleText, tips: tips, legal: MONEY_LEGAL
+    };
+  };
+
+  /* 무료 미리보기 박스 (2027 신년운세 결과 화면 — 결제 전 표시) */
+  JA.moneyGuidePreviewHTML = function (r) {
+    var g = JA.moneyGuide(r);
+    var good = g.goodMonths.length ? g.goodMonths.join(', ') : '—';
+    var bad = g.badMonths.length ? g.badMonths.join(', ') : '—';
+    return '<h4>💰 2027 정미년 돈 방향 · 재물 흐름 미리보기</h4>' +
+      '<div class="kv"><b>재물이 모이는 방향</b><span><b class="notranslate">' + esc(g.wealthHanja + '(' + g.wealthKo + ') → ' + g.wealthDir) + '</b> <small style="color:var(--muted)">· 보완 방향 ' + esc(g.luckyDir) + '(' + esc(g.luckyElemKo) + ')</small></span></div>' +
+      '<div class="kv"><b>돈이 들어오기 좋은 달</b><span>' + esc(good) + '</span></div>' +
+      '<div class="kv"><b>지출·투자 조심할 달</b><span>' + esc(bad) + '</span></div>' +
+      '<div class="kv"><b>나에게 맞는 돈 버는 방식</b><span>' + esc(g.styleLabel) + '</span></div>' +
+      '<p class="hint" style="margin:8px 0 0;font-size:12.5px">→ 방향 해석·계절·월별 시기·현실 재무 팁 전체는 아래 상세 리포트의 「💰 2027 정미년 돈 방향 · 재물 흐름 가이드」(5,000원)에서 이어집니다.</p>' +
+      '<p class="mp-legal">' + esc(g.legal) + '</p>';
+  };
+
+  /* 상세 리포트 섹션 — 💰 2027 정미년 돈 방향 · 재물 흐름 가이드 */
+  JA.moneyGuideSectionHTML = function (r) {
+    var g = JA.moneyGuide(r);
+    return '<div class="money-guide-card">' +
+      '<div class="kv"><b>① 재물이 모이는 방향</b><span>' + esc(g.dirText) + '</span></div>' +
+      '<div class="kv"><b>② 돈이 좋은 시기</b><span>' + esc(g.seasonText) + '</span></div>' +
+      '<div class="kv"><b>③ 조심할 달</b><span>' + esc(g.cautionText) + '</span></div>' +
+      '<div class="kv"><b>④ 돈 버는 방식</b><span><b>' + esc(g.styleLabel) + '</b> — ' + esc(g.styleText) + '</span></div>' +
+      '<div class="kv"><b>⑤ 현실 재무 팁</b><span><ul style="margin:0;padding-left:18px">' + g.tips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></span></div>' +
+      '<div class="kv"><b>보완 오행 방향</b><span>' + esc(g.luckyText) + '</span></div>' +
+      '</div>' +
+      '<p class="money-guide-legal">' + esc(g.legal) + '</p>';
+  };
+
   /* ═════════ 일반 분야별 정밀 리포트 ═════════ */
   JA.buildReport = function (r, category) {
     category = category || 'general';
@@ -341,14 +447,15 @@
 
     if (category === 'newyear') {
       var Y = SC.Y2027 && SC.Y2027[d.dmChar];
-      sec('1. 2027 정미년(丁未年) 총평', p(Y ? Y.summary : '') + p(Y ? Y.general : '') + p('2027년 세운 십신은 ' + r.sewoon.tenGodStem + '·' + r.sewoon.tenGodBranch + '입니다.') + p(SC.Y2027 ? '' : ''));
+      sec('1. 2027 정미년(丁未年) 총평', p(Y ? Y.summary : '') + p(Y ? Y.general : '') + p('2027년 세운 십신은 ' + r.sewoon.tenGodStem + '·' + r.sewoon.tenGodBranch + '입니다.'));
+      sec('2. 💰 2027 정미년 돈 방향 · 재물 흐름 가이드', JA.moneyGuideSectionHTML(r));
       if (Y) {
-        sec('2. 분야별 2027 운세', '<div class="kv"><b>재물운</b><span>' + esc(Y.wealth) + '</span></div><div class="kv"><b>직업·사업운</b><span>' + esc(Y.career) + '</span></div><div class="kv"><b>건강운</b><span>' + esc(Y.health) + '</span></div><div class="kv"><b>인연·가족운</b><span>' + esc(Y.love) + '</span></div>');
-        sec('3. 2027 분야별 참고 점수', JA.scoreBars(r, ['newyear', 'wealth', 'career', 'health', 'love']));
+        sec('3. 분야별 2027 운세', '<div class="kv"><b>재물운</b><span>' + esc(Y.wealth) + '</span></div><div class="kv"><b>직업·사업운</b><span>' + esc(Y.career) + '</span></div><div class="kv"><b>건강운</b><span>' + esc(Y.health) + '</span></div><div class="kv"><b>인연·가족운</b><span>' + esc(Y.love) + '</span></div>');
+        sec('4. 2027 분야별 참고 점수', JA.scoreBars(r, ['newyear', 'wealth', 'career', 'health', 'love']));
       }
-      sec('4. 현재 대운의 흐름', daeunHTML(r, 2027) + p(daeunText(r, 2027)));
-      sec('5. 2027년 월별 흐름', monthlyTable(r, 'newyear'));
-      sec('6. 2027년을 보내는 지혜', '<ul><li>보완 오행 ' + esc(r.lucky.elemKo) + ' — ' + esc(r.lucky.color) + ', ' + esc(r.lucky.direction) + ', 숫자 ' + esc(r.lucky.numbers) + '</li><li>세운의 십신(' + r.sewoon.tenGodStem + ')이 가리키는 일에 한 가지 목표를 집중하세요.</li><li>큰 결정은 월별 흐름표의 “주의” 달을 피해 점검하세요.</li><li>이 풀이는 문화·재미 참고 콘텐츠이며 의학·재무·법적 판단의 근거가 될 수 없습니다.</li></ul>');
+      sec('5. 현재 대운의 흐름', daeunHTML(r, 2027) + p(daeunText(r, 2027)));
+      sec('6. 2027년 월별 흐름', monthlyTable(r, 'newyear'));
+      sec('7. 2027년을 보내는 지혜', '<ul><li>보완 오행 ' + esc(r.lucky.elemKo) + ' — ' + esc(r.lucky.color) + ', ' + esc(r.lucky.direction) + ', 숫자 ' + esc(r.lucky.numbers) + '</li><li>세운의 십신(' + r.sewoon.tenGodStem + ')이 가리키는 일에 한 가지 목표를 집중하세요.</li><li>큰 결정은 월별 흐름표의 “주의” 달을 피해 점검하세요.</li><li>이 풀이는 문화·재미 참고 콘텐츠이며 의학·재무·법적 판단의 근거가 될 수 없습니다.</li></ul>');
     }
 
     return out;
@@ -788,6 +895,9 @@
       var Y = SC.Y2027 && SC.Y2027[d.dmChar];
       lines.push('【2027 정미년 신년운세 참고 해설】');
       if (Y) { lines.push(Y.summary); lines.push(Y.general); lines.push('재물: ' + Y.wealth); lines.push('직업·사업: ' + Y.career); lines.push('건강: ' + Y.health); lines.push('인연: ' + Y.love); }
+      var mg = JA.moneyGuide(r);
+      lines.push('【2027 돈 방향 · 재물 흐름】 재물이 모이는 방향: ' + mg.wealthHanja + '(' + mg.wealthKo + ') → ' + mg.wealthDir + ' / 돈이 좋은 달: ' + (mg.goodMonths.join(', ') || '-') + ' / 조심할 달: ' + (mg.badMonths.join(', ') || '-') + ' / 돈 버는 방식: ' + mg.styleLabel);
+      lines.push(mg.legal);
     } else if (cat === 'election') {
       lines.push('【선거·관운·리더십 참고 해설】');
       lines.push(D.election);

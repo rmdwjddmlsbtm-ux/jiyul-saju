@@ -6,7 +6,7 @@ import os, json, io
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PAGES_DIR = os.path.join(ROOT, '_build', 'pages')
 BASE = 'https://jiyul.dangttuk.kr/'
-VER = '20261227e'
+VER = '20261227f'
 
 
 def esc(s):
@@ -15,6 +15,7 @@ def esc(s):
 
 NAV = [
     ('home', 'index.html', 'nav.home', '홈'),
+    ('newyear', 'reading.html?category=newyear', 'nav.newyear', '🐍 2027 신년운세', 'hot'),
     ('reading', 'reading.html', 'nav.reading', '사주풀이'),
     ('election', 'reading.html?mode=election', 'nav.election', '선거·관운'),
     ('presidential', 'presidential.html', 'nav.presidential', '대통령 특별관'),
@@ -73,6 +74,7 @@ FOOTER = '''<footer class="site-foot">
     </div>
     <ul class="foot-links">
       <li><a class="kakao-foot-link" href="https://pf.kakao.com/_ZubkX/friend" target="_blank" rel="noopener">💬 카톡 채널 추가</a></li>
+      <li><a href="reading.html?category=newyear" data-i18n="nav.newyear">🐍 2027 신년운세</a></li>
       <li><a href="reading.html" data-i18n="nav.reading">사주풀이</a></li>
       <li><a href="reading.html?mode=election" data-i18n="nav.election">선거·관운</a></li>
       <li><a href="presidential.html" data-i18n="nav.presidential">대통령 특별관</a></li>
@@ -139,15 +141,16 @@ LD_ORG = {
 
 META = {
     'index': {
-        'title': '지율 (知律 · JIYUL) — 사주팔자·선거관운·대통령운·맞춤 부적·1:1 VIP 면담',
-        'desc': '24절기·60갑자 정밀 만세력으로 보는 사주팔자. 사업·창업운, 합격운, 취업·승진운, 건강운, 재물운, 연애·결혼운, 2027 정미년 신년운세, 선거·관운 99,000원, 대통령·국가리더십 특별관 5,000,000원, 맞춤 디지털 부적 50,000원, 1:1 영상·대면 면담(대면: 경북 상주시 내서면 서원리 544, 사전 예약제 · 임신기도·득자(得子) 기원 & 자녀운 상담). 6개 언어 내장·100여 개 언어 번역.',
-        'keywords': '지율, JIYUL, 사주팔자, 사주풀이, 만세력, 신년운세, 2027 정미년, 선거사주, 관운, 대통령운, 국가리더십, 부적, 디지털 부적, 합격운, 시험운, 취업운, 승진운, 재물운, 궁합, 오늘의 사주, VIP 면담, 임신기도, 득자 기원, 자녀운, 출산 상담, 택일, 상주 사주 상담',
+        'title': '2027 정미년 신년운세 · 돈 방향·재물 흐름 — 지율 (知律 · JIYUL) 사주팔자·선거관운·대통령운·맞춤 부적',
+        'desc': '2027 정미년(丁未) 신년운세를 가장 먼저 확인하세요. 24절기·60갑자 정밀 만세력으로 보는 내 일간 기준 2027 총운, 💰 돈 방향·재물 흐름 가이드(재물이 모이는 방향·좋은 달·주의 달·돈 버는 방식), 사업·창업운, 합격운, 취업·승진운, 건강운, 재물운, 연애·결혼운, 선거·관운 99,000원, 대통령·국가리더십 특별관 5,000,000원, 맞춤 디지털 부적 50,000원, 1:1 영상·대면 면담(대면: 경북 상주시 내서면 서원리 544, 사전 예약제 · 임신기도·득자(得子) 기원 & 자녀운 상담). 6개 언어 내장·100여 개 언어 번역.',
+        'keywords': '지율, JIYUL, 사주팔자, 사주풀이, 만세력, 신년운세, 2027 정미년, 2027 신년운세, 정미년 신년운세, 돈 방향, 재물 흐름, 재물운, 선거사주, 관운, 대통령운, 국가리더십, 부적, 디지털 부적, 합격운, 시험운, 취업운, 승진운, 궁합, 오늘의 사주, VIP 면담, 임신기도, 득자 기원, 자녀운, 출산 상담, 택일, 상주 사주 상담',
         'path': '',
         'jsonld': [
             {"@context": "https://schema.org", "@type": "WebSite", "name": "지율 (知律 · JIYUL)", "alternateName": ["JIYUL", "지율 사주"], "url": BASE,
              "inLanguage": ["ko", "en", "ja", "zh", "vi", "th"],
              "potentialAction": {"@type": "SearchAction", "target": BASE + "reading.html?q={search_term_string}", "query-input": "required name=search_term_string"}},
-            {"@context": "https://schema.org", "@type": "WebPage", "name": "지율 (知律 · JIYUL) — 사주팔자·선거관운·대통령운·맞춤 부적", "url": BASE, "about": LD_ORG, "publisher": LD_ORG},
+            {"@context": "https://schema.org", "@type": "WebPage", "name": "지율 (知律 · JIYUL) — 2027 정미년 신년운세·사주팔자·선거관운·대통령운·맞춤 부적", "url": BASE, "about": LD_ORG, "publisher": LD_ORG},
+            {"@context": "https://schema.org", "@type": "Service", "name": "지율 2027 정미년 신년운세 — 돈 방향·재물 흐름 가이드", "provider": LD_ORG, "serviceType": "신년운세·재물 흐름 참고 콘텐츠", "description": "2027 정미년(丁未) 총운과 돈 방향·재물 흐름 가이드(재물이 모이는 방향, 좋은 달·조심할 달, 돈 버는 방식, 현실 재무 팁). 금융·투자 자문이 아닌 전통 명리학 기반 참고 정보입니다.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW", "url": BASE + "reading.html?category=newyear"}},
             {"@context": "https://schema.org", "@type": "Service", "name": "지율 정밀 사주 리포트", "provider": LD_ORG, "serviceType": "사주풀이·명리 상담", "offers": {"@type": "Offer", "price": "5000", "priceCurrency": "KRW", "url": BASE + "reading.html"}},
             {"@context": "https://schema.org", "@type": "Service", "name": "지율 선거·관운·리더십 심층 분석", "provider": LD_ORG, "serviceType": "관운·리더십 분석", "offers": {"@type": "Offer", "price": "99000", "priceCurrency": "KRW", "url": BASE + "reading.html?mode=election"}},
             {"@context": "https://schema.org", "@type": "Service", "name": "지율 대통령·국가리더십 특별관", "provider": LD_ORG, "serviceType": "국가리더십 분석", "offers": {"@type": "Offer", "price": "5000000", "priceCurrency": "KRW", "url": BASE + "presidential.html"}},
@@ -276,8 +279,15 @@ SITEMAP_PAGES = ['', 'reading.html', 'election.html', 'presidential.html', 'dail
 
 def build_header(active):
     items = []
-    for key, href, i18n, label in NAV:
-        cls = ' class="is-active"' if key == active else ''
+    for row in NAV:
+        key, href, i18n, label = row[:4]
+        extra = row[4] if len(row) > 4 else ''
+        classes = []
+        if key == active:
+            classes.append('is-active')
+        if extra:
+            classes.append(extra)
+        cls = f' class="{" ".join(classes)}"' if classes else ''
         aria = ' aria-current="page"' if key == active else ''
         items.append(f'    <a href="{href}"{cls}{aria} data-i18n="{i18n}">{label}</a>')
     return HEADER.replace('__NAV__', '\n'.join(items))

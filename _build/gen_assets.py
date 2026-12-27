@@ -125,9 +125,9 @@ def make_og():
     d.text((x0, 118), '知律 · JIYUL', font=font(SERIF, 44), fill=GOLD_L + (255,))
     d.text((x0, 186), '지율', font=font(SANS, 104), fill=IVORY + (255,), stroke_width=2, stroke_fill=IVORY + (255,))
     d.text((x0, 322), '사주팔자 · 선거관운 · 대통령·국가리더십', font=font(SANS, 36), fill=(240, 232, 210, 240))
-    d.text((x0, 380), '사업·창업운 | 건강운 | 재물운 | 궁합 | 2027 신년운세', font=font(SANS, 26), fill=(200, 208, 222, 235))
+    d.text((x0, 380), '2027 신년운세(돈 방향·재물 흐름) | 사업·창업운 | 건강운 | 궁합', font=font(SANS, 25), fill=(200, 208, 222, 235))
     d.text((x0, 440), '맞춤 부적 50,000원 · 일반 리포트 5,000원', font=font(SANS, 26), fill=GOLD_L + (240,))
-    d.text((x0, 496), 'rmdwjddmlsbtm-ux.github.io/jiyul-saju', font=font(LATIN_B, 24), fill=(150, 165, 190, 255))
+    d.text((x0, 496), 'jiyul.dangttuk.kr', font=font(LATIN_B, 26), fill=(170, 185, 212, 255))
     return img
 
 

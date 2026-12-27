@@ -537,3 +537,33 @@ table.tbl td.num{white-space:nowrap}
 .tarot-unlock-row input{flex:1;min-width:0;padding:8px 10px;border:1.5px solid var(--line-2);border-radius:10px;font-size:13px}
 .tarot-guide{margin:0;padding-left:18px;font-size:13.5px;line-height:1.75}
 .tarot-guide li{margin-bottom:6px}
+
+/* ═══════ 2026-12-27 2027 정미년 신년운세 최우선 노출 개편 ═══════ */
+.main-nav a.hot{color:#ffe2a6;background:rgba(200,162,74,.18);border:1px solid rgba(200,162,74,.6);font-weight:900}
+.main-nav a.hot:hover{background:rgba(200,162,74,.32);color:#fff}
+.hero-cta-main{box-shadow:0 14px 30px -12px rgba(200,162,74,.85),0 0 0 3px rgba(200,162,74,.18)}
+.hero-ny-note{margin:-6px 0 16px;font-size:13.5px;font-weight:700;color:#f4ecd9}
+.hero-ny-note b{color:var(--gold-2)}
+.mm.mm-hot{background:linear-gradient(180deg,#e8cd87,#c8a24a);border-color:#fff3d1;color:#17263d;box-shadow:0 0 0 3px rgba(232,205,135,.28),0 12px 26px -12px rgba(0,0,0,.9);min-width:84px}
+.mm.mm-hot b{color:#17263d}
+.mm.mm-hot small{color:#3c4a61;font-weight:800}
+.mm.mm-hot:hover,.mm.mm-hot:focus-visible{color:#0f1b2d;filter:brightness(1.08)}
+.field-card.is-hot{border:1.5px solid var(--gold);background:linear-gradient(180deg,#fffaf0,var(--paper))}
+.newyear-band{position:relative;overflow:hidden;border-radius:22px;padding:30px 28px;background:radial-gradient(700px 260px at 92% 0%,rgba(227,199,124,.28),transparent 62%),linear-gradient(160deg,#20365a 0%,var(--navy) 62%,#0a1322 100%);color:#eef2fa;border:1.5px solid var(--gold);box-shadow:var(--shadow)}
+.newyear-band::before{content:"未";position:absolute;right:10px;bottom:-46px;font-family:var(--serif);font-size:200px;color:rgba(200,162,74,.1);line-height:1;pointer-events:none}
+.newyear-band .ny-copy{position:relative;z-index:1}
+.newyear-band h2{font-family:var(--serif);font-size:clamp(23px,3.8vw,34px);color:#fff;margin:0 0 8px}
+.newyear-band .ny-lead{color:#dfe6f5;font-size:14.5px;line-height:1.7;max-width:820px;margin:0 0 12px}
+.newyear-band .ny-points{margin-bottom:16px}
+.newyear-band .ny-cta{max-width:640px}
+.newyear-band .legal-inline{color:#a9b6cd}
+@media (max-width:520px){.mm.mm-hot{min-width:70px;padding:4px 6px}.mm.mm-hot b{font-size:10px}.newyear-band{padding:22px 16px;border-radius:18px}}
+.money-preview{margin-top:12px;border:1.5px solid var(--gold);border-radius:16px;padding:16px 18px;background:linear-gradient(180deg,#fffaf0,#fff);box-shadow:var(--shadow-sm)}
+.money-preview h4{margin:0 0 8px;font-size:16px;color:var(--navy);font-family:var(--serif)}
+.money-preview .kv{display:flex;gap:8px;font-size:13.5px;margin:0 0 6px;line-height:1.6}
+.money-preview .kv b{flex:0 0 132px;color:var(--navy)}
+.money-preview .mp-legal{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
+.money-guide-card{background:rgba(200,162,74,.08);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.money-guide-card .kv{display:flex;gap:8px;font-size:13.5px;margin:0 0 6px;line-height:1.65}
+.money-guide-card .kv b{flex:0 0 108px;color:var(--navy)}
+.money-guide-legal{margin:10px 0 0;font-size:12px;line-height:1.65;color:var(--muted);border-top:1px dashed var(--line-2);padding-top:8px}
