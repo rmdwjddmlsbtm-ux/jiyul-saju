@@ -6,7 +6,7 @@ import os, json, io
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PAGES_DIR = os.path.join(ROOT, '_build', 'pages')
 BASE = 'https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/'
-VER = '20261227c'
+VER = '20261227d'
 
 
 def esc(s):
@@ -72,6 +72,7 @@ FOOTER = '''<footer class="site-foot">
       <ul class="family-links">__FAMILY__</ul>
     </div>
     <ul class="foot-links">
+      <li><a class="kakao-foot-link" href="https://pf.kakao.com/_ZubkX/friend" target="_blank" rel="noopener">💬 카톡 채널 추가</a></li>
       <li><a href="reading.html" data-i18n="nav.reading">사주풀이</a></li>
       <li><a href="reading.html?mode=election" data-i18n="nav.election">선거·관운</a></li>
       <li><a href="presidential.html" data-i18n="nav.presidential">대통령 특별관</a></li>
@@ -258,7 +259,9 @@ def build_printmark():
 
 
 def page_scripts(scripts):
-    return '\n'.join(f'<script src="{s}?v={VER}"></script>' for s in scripts)
+    out = '\n'.join(f'<script src="{s}?v={VER}"></script>' for s in scripts)
+    # 카카오톡 채널 추가 플로팅 버튼 (2026-12-27) — 모든 페이지 공통
+    return out + f'\n<script src="js/kakao-channel.js?v={VER}"></script>'
 
 
 def build_page(name, m):

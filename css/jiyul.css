@@ -354,6 +354,9 @@ table.tbl td.num{white-space:nowrap}
 .foot-sec h4{font-size:12px;letter-spacing:.08em;color:var(--gold-2);margin:0 0 8px;text-transform:uppercase}
 .family-links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .family-links a{display:inline-block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700}
+/* 카카오톡 채널 추가 (2026-12-27) — 푸터 링크 */
+.foot-links a.kakao-foot-link{display:inline-flex;align-items:center;gap:4px;background:#FEE500;color:#191919;font-weight:800;padding:5px 12px;border-radius:999px;border:1px solid rgba(0,0,0,.08)}
+.foot-links a.kakao-foot-link:hover{filter:brightness(.95);color:#191919}
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:0;margin:0 0 14px;font-size:12.5px;font-weight:700}
 .foot-biz{font-size:12px;line-height:1.75;color:#93a2bc;margin:0 0 12px;border-top:1px solid rgba(255,255,255,.1);padding-top:14px}
 .foot-legal{font-size:11.5px;line-height:1.65;color:#8593ad;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:11px 13px;margin:0 0 12px}
@@ -366,7 +369,7 @@ table.tbl td.num{white-space:nowrap}
 /* ── 토스트 ── */
 .toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:5000;background:rgba(15,27,45,.95);color:#fff;border:1px solid rgba(200,162,74,.6);padding:11px 18px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;max-width:88vw;text-align:center}
 .toast.is-show{opacity:1;transform:translate(-50%,0)}
-.pwa-install-btn{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:300;padding:12px 16px;border:1px solid rgba(200,162,74,.7);border-radius:999px;background:#12224a;color:#e8c65a;font-weight:800;font-size:13px;box-shadow:0 12px 24px -12px rgba(11,21,48,.9);cursor:pointer}
+.pwa-install-btn{position:fixed;right:14px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:300;padding:12px 16px;border:1px solid rgba(200,162,74,.7);border-radius:999px;background:#12224a;color:#e8c65a;font-weight:800;font-size:13px;box-shadow:0 12px 24px -12px rgba(11,21,48,.9);cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}
 
 /* ═══════ 확장: 원형 만세력 원반 · 주제 칩 · 오늘의 사주 · 인쇄 마크 ═══════ */
@@ -421,7 +424,7 @@ table.tbl td.num{white-space:nowrap}
 @media print{
   @page{margin:13mm 12mm 16mm}
   html,body{background:#fff!important;color:#111!important}
-  .site-head,.main-nav,.lang-banner,.site-foot,.no-print,.modal,.toast,.pwa-install-btn,.vip-cta,.hero-cta,.skip-link,.legal-band,.lang-banner,.form-msg,.tabs button:not(.is-active){display:none!important}
+  .site-head,.main-nav,.lang-banner,.site-foot,.no-print,.modal,.toast,.pwa-install-btn,.kakao-channel-fab,.vip-cta,.hero-cta,.skip-link,.legal-band,.lang-banner,.form-msg,.tabs button:not(.is-active){display:none!important}
   .btn{display:none!important}
   .print-watermark{display:block!important;position:fixed;left:50%;top:50%;width:min(58vw,440px);transform:translate(-50%,-50%);opacity:.075;z-index:0;pointer-events:none;color:#0F1B2D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .print-seal{display:flex!important;position:fixed;right:9mm;bottom:9mm;align-items:center;gap:2.4mm;z-index:9999;color:#B82924;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:var(--font);font-weight:800;font-size:8.5pt;line-height:1.32}
