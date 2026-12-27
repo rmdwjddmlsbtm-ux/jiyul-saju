@@ -199,6 +199,15 @@ META = {
         'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 맞춤 디지털 기원 부적", "url": BASE + "talisman.html", "provider": LD_ORG, "serviceType": "디지털 기원 부적 콘텐츠", "offers": {"@type": "Offer", "price": "50000", "priceCurrency": "KRW"}}],
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/talisman.js'],
     },
+    'election-talisman': {
+        'title': '당선 기원부적 (10,000,000원) — 王 3등급 자동 배정 · 황금/은빛/흑빛 王 — 지율 JIYUL',
+        'desc': '이름·생년월일(양/음력)·시각·기원 문구를 넣으면 관운·리더십 참고 지표에 따라 上品·黃金王符(황금 王) / 中品·白銀王符(은빛 王) / 下品·漆黑王符(흑빛 王)로 자동 배정되는 당선 기원부적(當選 祈願符). 3종 공통 10,000,000원 · 구매자 선택 불가 · 개인 각인 1080×1920 고해상도 PNG. 전통 명리 참고용 개인 기원 디지털 아트이며 당선을 보장하거나 예측하지 않습니다.',
+        'keywords': '당선 기원부적, 當選 祈願符, 황금 王, 은빛 王, 흑빛 王, 黃金王符, 白銀王符, 漆黑王符, 관운, 리더십, 지율, JIYUL',
+        'path': 'election-talisman.html',
+        'active': 'talisman',
+        'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 당선 기원부적 (當選 祈願符) — 王 3등급 자동 배정", "url": BASE + "election-talisman.html", "provider": LD_ORG, "serviceType": "개인 기원 디지털 아트 콘텐츠", "description": "관운·리더십 참고 지표 구간에 따라 上品·黃金王符 / 中品·白銀王符 / 下品·漆黑王符로 자동 배정되는 개인 각인 디지털 부적. 전통 명리 참고용이며 당선을 보장하거나 예측하지 않습니다.", "offers": {"@type": "Offer", "price": "10000000", "priceCurrency": "KRW"}}],
+        'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/saju-jie-data.js', 'js/saju-lunar-data.js', 'js/saju-engine.js', 'js/saju-content.js', 'js/jiyul-content.js', 'js/jiyul-analysis.js', 'js/election-talisman.js'],
+    },
     'tarot': {
         'title': '정통 78장 타로 심층 리딩 (10,000원) — 원카드·쓰리카드·주제별 12종 — 지율 JIYUL',
         'desc': '메이저 22장·마이너 56장 정통 78장 타로 덱으로 오늘의 메시지(원카드 무료 맛보기), 과거·현재·미래 쓰리카드, 연애·재물·사업·직장·합격·건강 등 12개 주제별 심층 리딩. 카드별 정·역방향 해설·행동 가이드·후속 질문 대화 · 10,000원.',
@@ -274,7 +283,7 @@ META = {
     },
 }
 
-SITEMAP_PAGES = ['', 'reading.html', 'election.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html', 'member.html', 'consultation.html', 'privacy.html', 'terms.html', 'refund.html', 'legal.html']
+SITEMAP_PAGES = ['', 'reading.html', 'election.html', 'election-talisman.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html', 'member.html', 'consultation.html', 'privacy.html', 'terms.html', 'refund.html', 'legal.html']
 
 
 def build_header(active):
@@ -381,7 +390,7 @@ def build():
     # sitemap
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for p in SITEMAP_PAGES:
-        pri = '1.0' if p == '' else ('0.8' if p in ('reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html') else '0.5')
+        pri = '1.0' if p == '' else ('0.8' if p in ('reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'election-talisman.html', 'tarot.html') else '0.5')
         sm.append(f'  <url><loc>{BASE}{p}</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>{pri}</priority></url>')
     sm.append('</urlset>')
     io.open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sm) + '\n')

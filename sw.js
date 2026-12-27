@@ -1,7 +1,7 @@
 /* 지율 (知律 · JIYUL) 서비스워커 — PWA 오프라인 대비
    전략: network-first (항상 최신 우선, 실패 시 캐시 → offline.html) */
 const CACHE_PREFIX = 'jiyul-pwa-';
-const CACHE_NAME = CACHE_PREFIX + 'v4';
+const CACHE_NAME = CACHE_PREFIX + 'v5';
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
 const OFFLINE_URL = scopeUrl('offline.html');
@@ -20,6 +20,11 @@ const PRECACHE_URLS = [
   scopeUrl('js/saju-content.js'),
   scopeUrl('js/jiyul-content.js'),
   scopeUrl('js/jiyul-analysis.js'),
+  scopeUrl('election-talisman.html'),
+  scopeUrl('js/election-talisman.js'),
+  scopeUrl('assets/election-talisman/bg_gold.jpg'),
+  scopeUrl('assets/election-talisman/bg_silver.jpg'),
+  scopeUrl('assets/election-talisman/bg_black.jpg'),
   scopeUrl('icons/icon-192.png'),
   scopeUrl('icons/icon-512.png')
 ];
