@@ -416,19 +416,25 @@
     document.body.style.overflow = '';
   };
 
-  /* 결제 안내 모달 (가짜 결제 성공 처리 금지 — 항상 정직 안내) */
+  /* 결제 안내 모달 (가짜 결제 성공 처리 금지 — 항상 정직 안내)
+   *  · 2026-12-27: 전자상거래법 청약철회 사전 고지·동의 체크(사전 체크 해제) 전에는 결제 페이지가 열리지 않음. */
   J.openPaymentModal = function (opts) {
     // opts: {title, price, desc, url, canPay, honest, claimType, claimLabel}
     var priceTxt = typeof opts.price === 'number' ? J.fmtWon(opts.price) : opts.price;
     var u = JSAuth.current();
+    var payConsentHtml = '<div class="modal-consent">' +
+      '<label for="payConsentChk"><input type="checkbox" id="payConsentChk"><span><b>' + J.esc(J.t('common.payConsent')) + '</b> <a href="refund.html" target="_blank" rel="noopener" style="font-weight:800;text-decoration:underline">환불·청약철회</a> · <a href="terms.html" target="_blank" rel="noopener" style="font-weight:800;text-decoration:underline">이용약관</a></span></label>' +
+      '<p style="margin:6px 0 0;font-size:11.5px;color:var(--muted)">디지털 콘텐츠는 열람·다운로드 개시 후 청약철회가 제한됩니다(전자상거래법 제17조 제2항). 결제 전에 본 안내를 확인·동의해 주세요.</p>' +
+      '</div>';
     var html = '' +
       '<h3>' + J.esc(opts.title) + '</h3>' +
       '<div class="modal-price">' + J.esc(priceTxt) + '</div>' +
       '<p>' + J.esc(opts.desc || '') + '</p>' +
       (opts.url
-        ? '<p style="margin-top:12px"><a class="btn btn-gold btn-block" id="payOpenLink" href="' + J.esc(opts.url) + '" target="_blank" rel="noopener">결제 페이지 열기</a></p>' +
-          '<p class="hint" style="font-size:12px;color:var(--muted)">새 창으로 열린 결제 페이지에서 결제를 마쳐 주세요. 결제 완료 후 이 화면으로 돌아와 주문번호를 남겨 주세요.</p>'
-        : '<div class="warn-box" style="margin-top:12px">' + J.esc(opts.unlinked || '온라인 결제 연결 준비 중입니다. 원장님 확인 후 결제·입금 안내를 드립니다.') + '</div>') +
+        ? payConsentHtml +
+          '<p style="margin-top:12px"><a class="btn btn-gold btn-block is-disabled" id="payOpenLink" data-href="' + J.esc(opts.url) + '" aria-disabled="true" target="_blank" rel="noopener">결제 페이지 열기</a></p>' +
+          '<p class="hint" style="font-size:12px;color:var(--muted)">위 [필수] 안내에 동의(체크)해야 결제 페이지가 열립니다. 새 창으로 열린 결제 페이지에서 결제를 마쳐 주세요. 결제 완료 후 이 화면으로 돌아와 주문번호를 남겨 주세요.</p>'
+        : payConsentHtml + '<div class="warn-box" style="margin-top:12px">' + J.esc(opts.unlinked || '온라인 결제 연결 준비 중입니다. 원장님 확인 후 결제·입금 안내를 드립니다.') + '</div>') +
       '<div class="note-box" style="margin-top:10px">' + J.esc(opts.honest || PAY.honestNotice || '') + '</div>' +
       (opts.legal ? '<p class="hint" style="font-size:11.5px;color:var(--muted)">' + J.esc(opts.legal) + '</p>' : '') +
       '<hr style="border:0;border-top:1px dashed var(--line-2);margin:14px 0">' +
@@ -441,12 +447,27 @@
         : '<p style="font-size:13px">결제 확인 요청은 <a href="' + J.esc(J.pageWithNext('member.html', currentFileHash())) + '" style="font-weight:800;color:var(--navy-3)">회원 로그인</a> 후 남길 수 있습니다.</p>') +
       '';
     J.openModal(html);
+    var pc = document.getElementById('payConsentChk');
+    var pl = document.getElementById('payOpenLink');
+    function syncPayLink() {
+      if (!pc || !pl) return;
+      if (pc.checked) {
+        pl.setAttribute('href', pl.getAttribute('data-href') || '');
+        pl.classList.remove('is-disabled'); pl.removeAttribute('aria-disabled');
+      } else {
+        pl.removeAttribute('href');
+        pl.classList.add('is-disabled'); pl.setAttribute('aria-disabled', 'true');
+      }
+    }
+    if (pc) pc.addEventListener('change', syncPayLink);
+    if (pl) pl.addEventListener('click', function (ev) { if (pc && !pc.checked) { ev.preventDefault(); } });
     var btn = document.getElementById('claimSubmitBtn');
     if (btn) {
       btn.addEventListener('click', function () {
         var orderNo = (document.getElementById('claimOrderNo').value || '').trim();
         var memo = (document.getElementById('claimMemo').value || '').trim();
         var msg = document.getElementById('claimMsg');
+        if (pc && !pc.checked) { msg.textContent = '결제 전 안내 확인(필수)에 체크해 주세요.'; msg.className = 'form-msg is-err'; return; }
         if (!orderNo) { msg.textContent = '주문번호 또는 입금자명을 입력해 주세요.'; msg.className = 'form-msg is-err'; return; }
         J.addPayClaim({ type: opts.claimType || 'general', typeLabel: opts.claimLabel || opts.title, orderNo: orderNo, memo: memo, price: opts.price });
         msg.textContent = '결제 확인 요청이 접수되었습니다. 원장님 확인 후 열람·안내해 드립니다.';

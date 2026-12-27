@@ -295,6 +295,13 @@
   }
 
   function openBuy() {
+    var ck = $('tlConsentChk'), cm = $('tlMsg');
+    if (!ck || !ck.checked) {
+      if (cm) { cm.textContent = '개인정보 수집·이용 및 청약철회 제한 안내 동의(필수)에 체크해 주세요.'; cm.className = 'form-msg is-err'; }
+      try { ck.focus(); ck.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+      return;
+    }
+    if (cm) { cm.textContent = ''; cm.className = 'form-msg'; }
     var o = currentOpt();
     J.openPaymentModal({
       title: '지율 맞춤 디지털 기원 부적 — ' + o.type.ko,
@@ -335,6 +342,8 @@
     ['tlName', 'tlHanja', 'tlBirth', 'tlWish'].forEach(function (id) { $(id).addEventListener('input', redraw); });
     box.addEventListener('change', redraw);
     $('buyBtn').addEventListener('click', openBuy);
+    var ckEl = $('tlConsentChk');
+    if (ckEl) ckEl.addEventListener('change', function () { var cm = $('tlMsg'); if (cm && ckEl.checked) { cm.textContent = ''; cm.className = 'form-msg'; } });
     $('dlPdfBtn').addEventListener('click', downloadPDF);
     $('dlPngBtn').addEventListener('click', downloadPNG);
     $('dlWallBtn').addEventListener('click', downloadWallpaper);

@@ -5,8 +5,8 @@ import os, json, io
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PAGES_DIR = os.path.join(ROOT, '_build', 'pages')
-BASE = 'https://rmdwjddmlsbtm-ux.github.io/jiyul-saju/'
-VER = '20261227d'
+BASE = 'https://jiyul.dangttuk.kr/'
+VER = '20261227e'
 
 
 def esc(s):
@@ -81,15 +81,33 @@ FOOTER = '''<footer class="site-foot">
       <li><a href="tarot.html" data-i18n="nav.tarot">🔮 타로 리딩</a></li>
       <li><a href="terms.html" data-i18n="ft.terms">이용약관</a></li>
       <li><a href="privacy.html" data-i18n="ft.privacy">개인정보처리방침</a></li>
-      <li><a href="refund.html" data-i18n="ft.refund">환불규정</a></li>
+      <li><a href="refund.html" data-i18n="ft.refund">환불·청약철회</a></li>
+      <li><a href="legal.html" data-i18n="ft.legal">법적 고지/면책</a></li>
       <li><a href="consultation.html" data-i18n="ft.consult">VIP 면담 신청</a></li>
       <li><a href="admin.html" data-i18n="ft.admin">관리자</a></li>
     </ul>
     <p class="foot-biz">당뚝마을누룽지연구소 404-22-00844 · 대표 조영덕 · 경북 구미시 형곡로 240 · 054-443-6655 · 통신판매업 제2019-경북구미-0397호</p>
     <p class="foot-legal" data-i18n="legal.short">본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요.</p>
-    <div class="foot-bottom"><span>© 2026 JIYUL 知律 · 지율. All rights reserved.</span><span>rmdwjddmlsbtm-ux.github.io/jiyul-saju</span></div>
+    <div class="foot-bottom"><span>© 2026 JIYUL 知律 · 지율. All rights reserved.</span><span>jiyul.dangttuk.kr</span></div>
   </div>
 </footer>
+'''
+
+# 전 페이지 공통 — 법적 고지 · 면책 안내 스트립 (푸터 바로 위)
+LEGAL_STRIP = '''<section class="legal-strip" aria-label="법적 고지 및 면책 안내">
+  <div class="wrap ls-in">
+    <div>
+      <p class="ls-t" data-i18n="ls.title">⚖️ 법적 고지 · 면책 안내</p>
+      <p class="ls-d" data-i18n="ls.text">지율의 모든 서비스는 전통 명리학·타로·민속문화에 기반한 문화·상담 참고 콘텐츠이며, 미래를 단정하거나 결과를 보장하지 않습니다. 의학적 진단·치료, 금융·투자 자문, 법률 판단, 선거 당락 예측·보증을 제공하지 않습니다.</p>
+    </div>
+    <ul class="ls-links">
+      <li><a href="terms.html" data-i18n="ft.terms">이용약관</a></li>
+      <li><a href="privacy.html" data-i18n="ft.privacy">개인정보처리방침</a></li>
+      <li><a href="refund.html" data-i18n="ft.refund">환불·청약철회</a></li>
+      <li><a href="legal.html" data-i18n="ft.legal">법적 고지/면책</a></li>
+    </ul>
+  </div>
+</section>
 '''
 
 WANG_SVG = '''<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="지율 知律 王">
@@ -202,6 +220,22 @@ META = {
         'jsonld': [{"@context": "https://schema.org", "@type": "Service", "name": "지율 1:1 VIP 영상·대면 면담", "url": BASE + "consultation.html", "provider": LD_ORG, "serviceType": "1:1 명리 면담", "location": {"@type": "Place", "name": "지율 1:1 대면 면담실", "address": {"@type": "PostalAddress", "streetAddress": "내서면 서원리 544", "addressLocality": "상주시", "addressRegion": "경상북도", "addressCountry": "KR"}}, "offers": {"@type": "Offer", "price": "2000000", "priceCurrency": "KRW"}}],
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/saju-jie-data.js', 'js/saju-lunar-data.js', 'js/saju-engine.js', 'js/saju-content.js', 'js/jiyul-content.js', 'js/jiyul-analysis.js', 'js/consultation.js'],
     },
+    'election': {
+        'title': '선거·관운·리더십 분석 안내 — 공직선거법 안전 고지 — 지율 (知律 · JIYUL)',
+        'desc': '지율의 선거·관운·리더십 분석은 전통 명리학의 관운·인덕·리더십 성향을 다루는 문화·상담 참고 콘텐츠입니다. 특정 후보자·정당에 대한 지지·반대·비방·선거운동 및 여론조사가 아니며, 당락을 단정하거나 예측 결과를 보장하지 않습니다.',
+        'keywords': '선거·관운, 관운 분석, 리더십 성향, 공직선거법 안전 고지, 지율',
+        'path': 'election.html',
+        'jsonld': [{"@context": "https://schema.org", "@type": "WebPage", "name": "지율 선거·관운·리더십 분석 안내", "url": BASE + "election.html", "description": "전통 명리학 기반 문화·상담 참고 콘텐츠. 특정 후보자·정당에 대한 지지·반대·비방·선거운동 및 여론조사가 아니며, 당락을 단정하거나 예측 결과를 보장하지 않습니다.", "publisher": LD_ORG}],
+        'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js'],
+    },
+    'legal': {
+        'title': '법적 고지 · 면책 안내 — 지율 (知律 · JIYUL)',
+        'desc': '지율 서비스의 법적 고지 및 면책 안내. 전통 명리·타로·민속문화 기반 문화·상담 참고 콘텐츠이며, 의학적 진단·치료, 금융·투자 자문, 법률 판단, 선거 당락 예측·보증을 제공하지 않습니다.',
+        'keywords': '지율 법적 고지, 면책, 의료법 안전 고지, 공직선거법 안전 고지, 개인정보, 청약철회',
+        'path': 'legal.html',
+        'jsonld': [{"@context": "https://schema.org", "@type": "WebPage", "name": "지율 법적 고지 · 면책 안내", "url": BASE + "legal.html", "publisher": LD_ORG}],
+        'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js'],
+    },
     'privacy': {
         'title': '개인정보처리방침 — 지율 (知律 · JIYUL)',
         'desc': '지율 개인정보처리방침. 수집 항목, 이용 목적, 보유 기간, 시범 운영(localStorage) 저장 안내, 이용자 권리.',
@@ -237,7 +271,7 @@ META = {
     },
 }
 
-SITEMAP_PAGES = ['', 'reading.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html', 'member.html', 'consultation.html', 'privacy.html', 'terms.html', 'refund.html']
+SITEMAP_PAGES = ['', 'reading.html', 'election.html', 'presidential.html', 'daily.html', 'academy.html', 'talisman.html', 'tarot.html', 'member.html', 'consultation.html', 'privacy.html', 'terms.html', 'refund.html', 'legal.html']
 
 
 def build_header(active):
@@ -251,7 +285,7 @@ def build_header(active):
 
 def build_footer():
     fam = '\n'.join(f'        <li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in FAMILY)
-    return FOOTER.replace('__FAMILY__', fam)
+    return LEGAL_STRIP + FOOTER.replace('__FAMILY__', fam)
 
 
 def build_printmark():
@@ -316,7 +350,7 @@ def build_head(name, m):
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="지율 知律">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="css/jiyul.css?v=<!--@CSSVER-->">
+<link rel="stylesheet" href="css/jiyul.css?v={VER}">
 {ld}
 </head>
 <body>

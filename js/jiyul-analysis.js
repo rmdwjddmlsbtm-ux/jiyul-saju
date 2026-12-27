@@ -322,7 +322,7 @@
       sec('2. 오행 편중이 부르는 약한 부위', strongElemBlock(r) + '<div class="kv"><b>가장 두터운 오행</b><span>' + C.ELEM[d.maxE].hanja + '(' + C.ELEM[d.maxE].ko + ') — ' + esc(C.ELEM[d.maxE].organ) + '</span></div><div class="kv"><b>가장 적은 오행</b><span>' + C.ELEM[d.minE].hanja + '(' + C.ELEM[d.minE].ko + ') — ' + esc(C.ELEM[d.minE].organ) + '</span></div>');
       sec('3. 2027 건강 흐름', p('2027 정미년 세운은 ' + r.sewoon.tenGodStem + '·' + r.sewoon.tenGodBranch + '입니다. ' + (['편관', '상관', '겁재'].indexOf(r.sewoon.tenGodStem) >= 0 ? '무리한 일정과 과로를 경계하고, 정기 점검을 미리 달력에 넣어 두세요.' : '큰 변동보다 생활 리듬을 다지기 좋은 흐름입니다.')) + (function () { var gb = goodBadMonths(r, 'health'); return '<p>특히 쉬어 가면 좋은 달: <b>' + (gb.bad.join(', ') || '없음') + '</b></p>'; })());
       sec('4. 생활 처방', luckyBlock(r) + '<p>규칙적인 수면과 가벼운 걷기(하루 30분), 물 자주 마시기를 기본으로 하세요.</p>');
-      sec('5. 꼭 기억할 점', '<p>이 건강운 풀이는 전통 명리학에 기반한 문화·참고 콘텐츠이며 의학적 진단·처방이 아닙니다. 몸에 이상이 느껴지면 반드시 의료기관에서 진료를 받으세요.</p>');
+      sec('5. 꼭 기억할 점', '<p>이 건강운 풀이는 전통 명리학에 기반한 문화·참고 콘텐츠이며 의학적 진단·처방이 아닙니다. 몸에 이상이 느껴지면 반드시 의료기관에서 진료를 받으세요.</p><div class="safety-box safety-box--medical"><b class="sb-title">🩺 의료법 안전 고지</b><p>본 서비스(임신기도·건강운·명리 상담 등)는 전통 문화·마음 위안 참고 콘텐츠이며, 의학적 진단·치료·난임 진료 또는 임신·건강을 보장·대체하지 않습니다. 건강 이상이나 난임은 반드시 전문 의료기관과 상담하세요.</p></div>');
     }
 
     if (category === 'wealth') {
@@ -773,7 +773,7 @@
       lines.push('【건강운 참고 해설】');
       lines.push(D.health);
       lines.push('가장 두터운 오행은 ' + C.ELEM[d.maxE].ko + ', 가장 적은 오행은 ' + C.ELEM[d.minE].ko + '입니다. ' + C.ELEM[d.minE].weak);
-      lines.push('※ 건강운은 문화·참고 콘텐츠이며 의학적 진단·처방이 아닙니다. 몸에 이상이 있으면 반드시 의료기관에서 진료를 받으세요.');
+      lines.push('※ 건강운은 문화·참고 콘텐츠이며 의학적 진단·처방이 아닙니다. 본 서비스(임신기도·건강운·명리 상담 등)는 전통 문화·마음 위안 참고 콘텐츠이며, 의학적 진단·치료·난임 진료 또는 임신·건강을 보장·대체하지 않습니다. 건강 이상이나 난임은 반드시 전문 의료기관과 상담하세요.');
     } else if (cat === 'wealth') {
       lines.push('【재물운 참고 해설】');
       lines.push(D.wealth);

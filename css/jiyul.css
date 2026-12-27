@@ -366,6 +366,28 @@ table.tbl td.num{white-space:nowrap}
 .legal-tag{flex:0 0 auto;background:var(--gold);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;margin-top:2px;white-space:nowrap}
 .legal-band p{margin:0;font-size:12px;line-height:1.6;color:#5b4514;font-weight:600}
 
+/* ═══════ 법적 안전 고지 (2026-12-27) — 의료·선거·면책 박스 + 전 페이지 공통 스트립 ═══════ */
+.safety-box{background:#fff8e6;border:1.5px solid #d9b85a;border-left:6px solid var(--gold);border-radius:12px;padding:12px 14px;margin:12px 0;font-size:13px;line-height:1.65;color:#3f3215}
+.safety-box b.sb-title{display:block;font-size:13.5px;color:#6b4e08;margin:0 0 4px}
+.safety-box p{margin:0}
+.safety-box--medical{background:#eef7f2;border-color:#9bcdb4;border-left-color:#2e8b62;color:#173a2c}
+.safety-box--medical b.sb-title{color:#1c5a40}
+.safety-box--election{background:#eef2fb;border-color:#a9bde3;border-left-color:#2f5aa8;color:#1b2f57}
+.safety-box--election b.sb-title{color:#23437f}
+.legal-strip{background:#fff6dc;border-top:2px solid var(--gold);padding:16px 0;color:#4a3a10}
+.legal-strip .ls-in{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.legal-strip .ls-t{font-weight:900;font-size:13.5px;margin:0 0 2px;color:#5b4308}
+.legal-strip .ls-d{font-size:12px;line-height:1.6;margin:0;max-width:760px}
+.legal-strip ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.legal-strip ul a{display:inline-block;background:#0f1b2d;color:#fff !important;font-size:12.5px;font-weight:800;padding:7px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.legal-strip ul a:hover{background:#23406b;color:#fff !important}
+.btn.is-disabled{opacity:.45;pointer-events:none;filter:grayscale(.25)}
+.consent-chip{display:flex;align-items:flex-start;gap:8px;background:#f4f1e8;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.6;color:#25324a}
+.consent-chip input{margin-top:3px;flex:0 0 auto}
+.modal-consent{background:#f4f1e8;border:1px solid #d9d2bf;border-radius:10px;padding:10px 12px;margin-top:10px;font-size:12.5px;line-height:1.6;color:#25324a}
+.modal-consent label{display:flex;align-items:flex-start;gap:8px;font-weight:700;cursor:pointer}
+.modal-consent input{margin-top:3px;flex:0 0 auto}
+
 /* ── 토스트 ── */
 .toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:5000;background:rgba(15,27,45,.95);color:#fff;border:1px solid rgba(200,162,74,.6);padding:11px 18px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;max-width:88vw;text-align:center}
 .toast.is-show{opacity:1;transform:translate(-50%,0)}

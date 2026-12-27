@@ -15,6 +15,10 @@
   <div class="band band-tight">
     <div class="wrap">
       <div class="warn-box" data-i18n="tl.legal">전통 민속문화 기반의 기원·심리적 위안·기념용 디지털 아트 콘텐츠이며, 의학적·재정적 효능을 보장하지 않습니다.</div>
+      <div class="safety-box safety-box--medical" role="note">
+        <b class="sb-title">🩺 의료 안전 고지 (건강기원 부적 등)</b>
+        <p data-i18n="legal.medical">본 서비스(임신기도·건강운·명리 상담 등)는 전통 문화·마음 위안 참고 콘텐츠이며, 의학적 진단·치료·난임 진료 또는 임신·건강을 보장·대체하지 않습니다. 건강 이상이나 난임은 반드시 전문 의료기관과 상담하세요.</p>
+      </div>
 
       <div class="talisman-layout">
         <!-- 미리보기 스테이지 -->
@@ -24,6 +28,7 @@
           <div class="btn-row no-print" style="margin-top:12px">
             <button type="button" class="btn btn-gold btn-lg" id="buyBtn" data-i18n="tl.buy">결제하고 워터마크 없는 부적 받기</button>
           </div>
+          <p class="form-msg" id="tlMsg" role="status"></p>
           <p class="ts-note" id="tlBuyNote">💳 <b>신용카드 · 가상계좌 · 계좌이체 · 무통장입금 지원 (당뚝마을 KICC 안전결제)</b> · 50,000원</p>
 
           <div class="dl-row" id="dlRow">
@@ -65,6 +70,10 @@
             </div>
             <p class="hint" style="margin-top:10px">※ 입력 정보는 이 브라우저에서만 부적 그림을 그리는 데 사용되며, 주문을 누르면 주문 내역(이름·생년·기원문)이 이 브라우저의 신청 내역에 저장됩니다.</p>
             <p class="hint">※ 부적에는 <b>붉은 인주 원형 「王」 정품 낙관</b>과 은은한 배경 인장 패턴(<span class="notranslate">JIYUL 知律 · 王</span>)이 항상 들어갑니다. 결제 전 미리보기에는 큰 샘플 워터마크가 함께 표시됩니다.</p>
+            <div class="note-box" style="margin-top:10px">
+              <label class="check-row" for="tlConsentChk" style="font-size:13.5px"><input type="checkbox" id="tlConsentChk" required><span><b data-i18n="tl.consent">[필수] 개인정보 수집·이용 동의 및 디지털 콘텐츠 청약철회 제한 안내 확인(열람·다운로드 개시 후)</b> <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">개인정보처리방침</a> · <a href="refund.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">환불·청약철회</a></span></label>
+              <p class="hint" style="margin:6px 0 0">워터마크 없는 파일을 내려받기 전에는 전액 환불이 가능하며, 다운로드(열람)를 시작한 뒤에는 전자상거래법 제17조 제2항에 따라 청약철회가 제한됩니다. 동의하지 않으시면 주문·저장이 진행되지 않습니다.</p>
+            </div>
           </form>
         </div>
       </div>

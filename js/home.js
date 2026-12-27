@@ -68,6 +68,12 @@
     $('askForm').addEventListener('submit', function (ev) {
       ev.preventDefault();
       var msg = $('askMsg');
+      if (!$('askConsentChk') || !$('askConsentChk').checked) {
+        msg.textContent = '질문·답변 저장 및 개인정보 수집·이용 동의(필수)에 체크해 주세요.';
+        msg.className = 'form-msg is-err';
+        try { $('askConsentChk').focus(); } catch (e) {}
+        return;
+      }
       var q = ($('askQuestion').value || '').trim();
       if (q.length < 5) { msg.textContent = '질문을 5자 이상 적어 주세요.'; msg.className = 'form-msg is-err'; return; }
       var found = findSajuForQuestion();

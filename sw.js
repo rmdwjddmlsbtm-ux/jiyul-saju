@@ -1,13 +1,14 @@
 /* 지율 (知律 · JIYUL) 서비스워커 — PWA 오프라인 대비
    전략: network-first (항상 최신 우선, 실패 시 캐시 → offline.html) */
 const CACHE_PREFIX = 'jiyul-pwa-';
-const CACHE_NAME = CACHE_PREFIX + 'v1';
+const CACHE_NAME = CACHE_PREFIX + 'v2';
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
 const OFFLINE_URL = scopeUrl('offline.html');
 const PRECACHE_URLS = [
   OFFLINE_URL,
   scopeUrl('index.html'),
+  scopeUrl('legal.html'),
   scopeUrl('manifest.json'),
   scopeUrl('css/jiyul.css'),
   scopeUrl('js/jiyul-config.js'),

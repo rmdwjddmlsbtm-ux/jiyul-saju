@@ -625,7 +625,7 @@
     ['pent-12', '펜타클 기사', 'pent', 12, '꾸준,신뢰,느림,성실',
       '말을 타고 천천히, 그러나 끝까지 가는 성실함',
       '느림·고집, 변화 없는 반복',
-      '빠르지 않아도 한 걸음씩 가고 있어요. 펜타클 기사는 꾸준함이 결국 이긴다고 말합니다.',
+      '빠르지 않아도 한 걸음씩 가고 있어요. 펜타클 기사는 꾸준함이 결국 큰 힘이 된다고 말합니다.',
       '하루에 하나씩 꾸준히 해낼 수 있는 일을 정하세요',
       '신뢰를 쌓는 약속을 지키세요',
       '너무 느리다며 조급해하지 마세요',
@@ -819,6 +819,14 @@
   /* ── 렌더링: 덱(뒷면) ── */
   function renderDeck() {
     var deck = $('tarotDeck'); if (!deck) return;
+    var ck = $('tarotConsentChk');
+    if (ck && !ck.checked) {
+      var cm = $('tarotConsentMsg');
+      if (cm) { cm.textContent = '질문·리딩 기록 저장 및 개인정보 수집·이용 동의(필수)에 체크해 주세요.'; cm.className = 'form-msg is-err'; }
+      try { ck.focus(); } catch (e) {}
+      return;
+    }
+    var cm0 = $('tarotConsentMsg'); if (cm0) { cm0.textContent = ''; cm0.className = 'form-msg'; }
     var n = state.mode === 'one' ? 1 : 3;
     state.drawn = drawCards(n);
     state.flipped = 0;
@@ -1004,6 +1012,8 @@
       });
       var sb = $('tarotShuffleBtn');
       if (sb) sb.addEventListener('click', renderDeck);
+      var ckEl = $('tarotConsentChk');
+      if (ckEl) ckEl.addEventListener('change', function () { var cm = $('tarotConsentMsg'); if (cm && ckEl.checked) { cm.textContent = ''; cm.className = 'form-msg'; } });
       var rb = $('tarotResetBtn');
       if (rb) rb.addEventListener('click', function () { $('tarotDeck').innerHTML = ''; $('tarotResult').hidden = true; $('tarotPickHint').textContent = '다시 섞을 준비가 됐습니다. 「카드 섞고 뽑기」를 눌러 주세요.'; });
       /* 담기 버튼 (원카드 무료 맛보기 안내를 위해) */

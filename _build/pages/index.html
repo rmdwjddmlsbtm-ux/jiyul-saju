@@ -162,7 +162,11 @@
         </a>
       </div>
       <p class="pay-methods">💳 <b>신용카드 · 가상계좌 · 계좌이체 · 무통장입금 지원 (당뚝마을 KICC 안전결제)</b> · 고액(200만 원~·500만 원) 상품은 카드사 한도·PG 심사를 고려해 가상계좌/무통장 입금을 병행 안내합니다.</p>
-      <p class="hint" id="homePrayerNote" style="margin-top:10px"><b data-i18n="home.prayer.title">🤍 임신기도 · 득자(得子) 기원 &amp; 자녀운 상담</b> — <span data-i18n="home.prayer.note">1:1 직접 대면 면담 장소: 경상북도 상주시 내서면 서원리 544 (사전 예약제 · 상세 오시는 길은 예약 확정 후 개별 안내). 출산·택일·자녀운 상담도 같은 곳에서 진행합니다. 본 기도·상담은 전통 문화·명리 차원의 정성과 마음의 위안을 위한 것이며, 의학적 난임 진료나 임신·출산을 보장하거나 대체하지 않습니다.</span></p>
+      <div class="safety-box safety-box--medical" id="homePrayerNote">
+        <b class="sb-title" data-i18n="home.prayer.title">🤍 임신기도 · 득자(得子) 기원 &amp; 자녀운 상담</b>
+        <p data-i18n="home.prayer.note">1:1 직접 대면 면담 장소: 경상북도 상주시 내서면 서원리 544 (사전 예약제 · 상세 오시는 길은 예약 확정 후 개별 안내). 출산·택일·자녀운 상담도 같은 곳에서 진행합니다. 본 기도·상담은 전통 문화·명리 차원의 정성과 마음의 위안을 위한 것이며, 의학적 난임 진료나 임신·출산을 보장하거나 대체하지 않습니다.</p>
+        <p style="margin-top:6px" data-i18n="legal.medical">본 서비스(임신기도·건강운·명리 상담 등)는 전통 문화·마음 위안 참고 콘텐츠이며, 의학적 진단·치료·난임 진료 또는 임신·건강을 보장·대체하지 않습니다. 건강 이상이나 난임은 반드시 전문 의료기관과 상담하세요.</p>
+      </div>
     </div>
   </section>
 
@@ -184,6 +188,7 @@
           <a class="btn btn-gold btn-lg" href="reading.html?mode=election" data-i18n="home.election.cta">선거·관운 심층 분석 보기</a>
         </div>
         <p class="legal-inline" data-i18n="legal.election">본 분석은 전통 명리학의 관운(官運)·인덕(人德)·리더십 성향을 다루는 문화·상담 참고 콘텐츠로, 당선·낙선 예측이나 보증, 특정 정당·후보에 대한 지지·비방을 포함하지 않습니다. 선거 관련 모든 판단과 활동은 관계 법령을 따라야 합니다.</p>
+        <p style="margin:6px 0 0;font-size:12px"><a href="election.html" style="color:var(--gold-2);font-weight:800;text-decoration:underline">선거·관운 공직선거법 안전 고지 자세히 보기 →</a></p>
       </div>
     </div>
   </section>
@@ -269,6 +274,10 @@
               <div class="field span-2">
                 <label for="askQuestion">질문 내용</label>
                 <textarea id="askQuestion" data-i18n-placeholder="home.ask.ph" placeholder="예) 내년 사업을 넓혀도 될까요? 이직 시기는? (자유롭게 질문)" maxlength="800" required></textarea>
+              </div>
+              <div class="field span-2">
+                <label class="check-row" for="askConsentChk" style="font-size:13.5px"><input type="checkbox" id="askConsentChk" required><span><b data-i18n="common.consentQ">[필수] 질문·답변 저장 및 개인정보 수집·이용 동의</b> <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800">(내용 보기)</a></span></label>
+                <p class="hint" style="margin:6px 0 0">질문 내용·분야·사주 요약·자동 참고 답변이 이 브라우저(localStorage)에 저장되며, 관리자 질문 대기함에 표시됩니다. 원치 않으시면 회원 포털에서 삭제하거나 <b>054-443-6655</b>로 삭제를 요청할 수 있습니다.</p>
               </div>
             </div>
             <button type="submit" class="btn btn-gold btn-block btn-lg" id="askSubmit" data-i18n="home.ask.cta">질문 등록하고 답변 받기</button>
