@@ -88,7 +88,7 @@ FOOTER = '''<footer class="site-foot">
       <li><a href="consultation.html" data-i18n="ft.consult">VIP 면담 신청</a></li>
       <li><a href="admin.html" data-i18n="ft.admin">관리자</a></li>
     </ul>
-    <p class="foot-biz">당뚝마을누룽지연구소 404-22-00844 · 대표 조영덕 · 경북 구미시 형곡로 240 · 054-443-6655 · 통신판매업 제2019-경북구미-0397호</p>
+    <p class="foot-biz">긍정의 뉴스 513-17-76440 · 대표 조영덕 · 경북 구미시 야은로 742-1 · 054-443-6655 · 이메일 rmdwjddmlsbtm@gmail.com · 통신판매업신고 제2018-경북구미-0349호</p>
     <p class="foot-legal" data-i18n="legal.short">본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요.</p>
     <div class="foot-bottom"><span>© 2026 JIYUL 知律 · 지율. All rights reserved.</span><span>jiyul.dangttuk.kr</span></div>
   </div>
@@ -135,7 +135,7 @@ LD_ORG = {
     "url": BASE,
     "logo": BASE + "icons/icon-512.png",
     "founder": {"@type": "Person", "name": "조영덕"},
-    "address": {"@type": "PostalAddress", "streetAddress": "형곡로 240", "addressLocality": "구미시", "addressRegion": "경상북도", "addressCountry": "KR"},
+    "address": {"@type": "PostalAddress", "streetAddress": "야은로 742-1", "addressLocality": "구미시", "addressRegion": "경상북도", "addressCountry": "KR"},
     "telephone": "+82-54-443-6655"
 }
 
