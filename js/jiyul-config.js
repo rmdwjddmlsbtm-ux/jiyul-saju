@@ -62,7 +62,7 @@
     bizName: '긍정의 뉴스',
     bizNo: '513-17-76440',
     bizCeo: '조영덕',
-    bizAddr: '경북 구미시 야은로 742-1',
+    bizAddr: '경북 구미시 형곡로41길 11',
     bizTel: '054-443-6655',
     bizEmail: 'rmdwjddmlsbtm@gmail.com',
     bizMailOrder: '제2018-경북구미-0349호',

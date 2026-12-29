@@ -147,7 +147,19 @@
 
       <!-- 결과 -->
       <section id="result" hidden style="margin-top:20px">
-        <div class="card card-gold-top">
+        <div class="card card-gold-top" id="resultCard">
+          <!-- 인쇄(PDF 결과지) 전용 머리말 — 화면에서는 숨김 -->
+          <div class="print-head" aria-hidden="true">
+            <div class="ph-brand">
+              <span class="ph-seal notranslate">王</span>
+              <div class="ph-brand-txt"><strong>지율 <span class="notranslate">JIYUL</span> 知律</strong><small>정밀 만세력 사주풀이 결과지 · jiyul.dangttuk.kr</small></div>
+            </div>
+            <div class="ph-meta">
+              <strong id="printTitle">사주풀이 결과지</strong>
+              <small id="printBirth"></small>
+              <small id="printHeadDate"></small>
+            </div>
+          </div>
           <div class="result-head">
             <h3 data-i18n="rd.res.title">사주 원국</h3>
             <span class="birth-line" id="resBirth"></span>
@@ -190,8 +202,22 @@
             </div>
           </div>
 
+          <!-- 결과지 받기 — PDF(인쇄) · 사진(PNG) : 결제 완료(열람 승인) 후 활성화 -->
+          <div class="dl-box no-print" id="downloadBox">
+            <div class="dl-head">
+              <h4>📥 결과지 받기</h4>
+              <p class="dl-sub">정식 결과지 PDF(A4 인쇄·PDF 저장)와 사진(PNG) 파일로 받아 두실 수 있습니다. 결제 완료(열람 승인) 후 버튼이 활성화됩니다.</p>
+            </div>
+            <div class="dl-btns">
+              <button type="button" class="btn btn-gold" id="dlPdfBtn" disabled aria-disabled="true" data-i18n="rd.dl.pdf">📄 PDF 결과지 저장</button>
+              <button type="button" class="btn btn-navy" id="dlSummaryBtn" disabled aria-disabled="true" data-i18n="rd.dl.summary">🖼️ 요약 결과지 사진(PNG) 저장</button>
+              <button type="button" class="btn btn-outline" id="dlFullBtn" disabled aria-disabled="true" data-i18n="rd.dl.full">🖼️ 전체 리포트 사진(PNG) 저장</button>
+            </div>
+            <p class="dl-lock" id="dlLockNote">🔒 결제 완료(열람 승인) 후 PDF·사진 저장 버튼이 활성화됩니다.</p>
+          </div>
+
           <!-- 주요 전환점 미리 알림 -->
-          <div class="card" id="transitionsCard" style="margin-top:20px">
+          <div class="card no-print" id="transitionsCard" style="margin-top:20px">
             <div class="section-head"><span class="section-num" aria-hidden="true">📅</span><h2 style="font-size:20px">주요 전환점 미리 알림</h2></div>
             <p class="sec-lead">삼재·대운 교체기·2027 충·형 달·아홉수·환갑을 만세력 계산으로 미리 정리합니다. 큰일을 예고하는 것이 아니라, 계약·건강·중요 결정을 한 번 더 점검하기 좋은 전환기를 차분히 알려 드립니다.</p>
             <div id="transitionsList"></div>
@@ -225,11 +251,18 @@
             <button type="button" class="btn btn-outline" id="printBtn" data-i18n="common.print">🖨 인쇄 / PDF 저장</button>
             <button type="button" class="btn btn-outline" id="againBtn" data-i18n="rd.actions.again">다른 사주 보기</button>
           </div>
-          <p class="hint" style="margin-top:10px">※ 본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요. <a href="legal.html" style="font-weight:800;text-decoration:underline">법적 고지 · 면책 안내</a></p>
+          <p class="hint result-legal" style="margin-top:10px">※ 본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요. <a href="legal.html" style="font-weight:800;text-decoration:underline">법적 고지 · 면책 안내</a></p>
+
+          <!-- 인쇄(PDF 결과지) 전용 꼬리말 — 법적 고지 · 사업자 정보 -->
+          <div class="print-foot" aria-hidden="true">
+            <p><b>지율 知律 · JIYUL</b> — 본 결과지는 전통 명리학·만세력(24절기 절입 시각·60갑자)에 기반한 문화·상담 참고 콘텐츠이며, 미래를 단정하거나 결과를 보장하지 않습니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 예측·보증을 제공하지 않습니다.</p>
+            <p class="pf-biz">긍정의 뉴스 513-17-76440 · 대표 조영덕 · 경북 구미시 형곡로41길 11 · 054-443-6655 · 통신판매업신고 제2018-경북구미-0349호 · 결과지 발급 <span id="printFootDate"></span></p>
+            <p class="pf-copy">© 2026 JIYUL 知律 · 지율 — 무단 복제·배포 금지 · 지율 王 정품 낙관</p>
+          </div>
         </div>
       </section>
 
-      <div class="card" style="margin-top:16px">
+      <div class="card no-print" id="recentCard" style="margin-top:16px">
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
           <div>
             <h3 style="font-size:16px;color:var(--navy);margin:0 0 4px">내 최근 조회 기록 (이 브라우저 저장)</h3>

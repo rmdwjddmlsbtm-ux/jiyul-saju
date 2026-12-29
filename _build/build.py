@@ -6,7 +6,7 @@ import os, json, io
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PAGES_DIR = os.path.join(ROOT, '_build', 'pages')
 BASE = 'https://jiyul.dangttuk.kr/'
-VER = '20261227g'
+VER = '20261229a'
 
 
 def esc(s):
@@ -88,7 +88,7 @@ FOOTER = '''<footer class="site-foot">
       <li><a href="consultation.html" data-i18n="ft.consult">VIP 면담 신청</a></li>
       <li><a href="admin.html" data-i18n="ft.admin">관리자</a></li>
     </ul>
-    <p class="foot-biz">긍정의 뉴스 513-17-76440 · 대표 조영덕 · 경북 구미시 야은로 742-1 · 054-443-6655 · 이메일 rmdwjddmlsbtm@gmail.com · 통신판매업신고 제2018-경북구미-0349호</p>
+    <p class="foot-biz">긍정의 뉴스 513-17-76440 · 대표 조영덕 · 경북 구미시 형곡로41길 11 · 054-443-6655 · 이메일 rmdwjddmlsbtm@gmail.com · 통신판매업신고 제2018-경북구미-0349호</p>
     <p class="foot-legal" data-i18n="legal.short">본 서비스(지율)는 전통 명리학·만세력을 기반으로 한 문화·상담 참고 콘텐츠입니다. 의학적 진단·처방, 금융·투자 자문, 법률 판단, 선거 당락 보증을 제공하지 않으며 결과는 참고용으로만 활용해 주세요.</p>
     <div class="foot-bottom"><span>© 2026 JIYUL 知律 · 지율. All rights reserved.</span><span>jiyul.dangttuk.kr</span></div>
   </div>
@@ -135,7 +135,7 @@ LD_ORG = {
     "url": BASE,
     "logo": BASE + "icons/icon-512.png",
     "founder": {"@type": "Person", "name": "조영덕"},
-    "address": {"@type": "PostalAddress", "streetAddress": "야은로 742-1", "addressLocality": "구미시", "addressRegion": "경상북도", "addressCountry": "KR"},
+    "address": {"@type": "PostalAddress", "streetAddress": "형곡로41길 11", "addressLocality": "구미시", "addressRegion": "경상북도", "addressCountry": "KR"},
     "telephone": "+82-54-443-6655"
 }
 
@@ -160,6 +160,7 @@ META = {
         'scripts': ['js/jiyul-config.js', 'js/jiyul-i18n.js', 'js/jiyul-common.js', 'js/saju-jie-data.js', 'js/saju-lunar-data.js', 'js/saju-engine.js', 'js/saju-content.js', 'js/jiyul-content.js', 'js/jiyul-analysis.js', 'js/home.js'],
     },
     'reading': {
+        'bodyClass': 'page-reading',
         'title': '정밀 사주풀이 · 합격운·취업운·재물운·연애운·선거관운 — 지율 JIYUL',
         'desc': '생년월일 양력·음력 입력으로 24절기 절입 시각 기준 4주 8자·오행·십신·대운을 계산. 합격운·시험운, 취업·이직·승진운, 재물·투자운, 연애·결혼운, 학업·진로운, 이사·부동산운, 계약·구설운, 자녀·해외운, 선거·관운·리더십 심층 분석(99,000원). 무료 맛보기.',
         'keywords': '사주풀이, 사주팔자, 만세력, 합격운, 시험운, 취업운, 이직운, 승진운, 재물운, 투자운, 연애운, 결혼운, 궁합, 학업운, 진로, 이사운, 부동산운, 계약운, 소송운, 구설운, 자녀운, 해외운, 여행운, 선거관운',
@@ -331,6 +332,7 @@ def build_page(name, m):
 
 def build_head(name, m):
     path = m['path']
+    body_cls = (' class="' + m['bodyClass'] + '"') if m.get('bodyClass') else ''
     url = BASE + path
     robots = m.get('robots', 'index,follow')
     ld = ''
@@ -372,7 +374,7 @@ def build_head(name, m):
 <link rel="stylesheet" href="css/jiyul.css?v={VER}">
 {ld}
 </head>
-<body>
+<body{body_cls}>
 '''
 
 

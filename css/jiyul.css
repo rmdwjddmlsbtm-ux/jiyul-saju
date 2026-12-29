@@ -444,10 +444,54 @@ table.tbl td.num{white-space:nowrap}
 .print-watermark,.print-seal{display:none}
 .print-watermark svg,.print-seal svg{display:block;width:100%;height:auto}
 @media print{
-  @page{margin:13mm 12mm 16mm}
+  @page{size:A4;margin:13mm 12mm 16mm}
   html,body{background:#fff!important;color:#111!important}
   .site-head,.main-nav,.lang-banner,.site-foot,.no-print,.modal,.toast,.pwa-install-btn,.kakao-channel-fab,.vip-cta,.hero-cta,.skip-link,.legal-band,.lang-banner,.form-msg,.tabs button:not(.is-active){display:none!important}
   .btn{display:none!important}
+  /* ── 지율 결과지 PDF (reading.html 전용, body.page-reading) ── */
+  .page-reading .hero,.page-reading #modeBanner,.page-reading #newyearBanner,.page-reading #formCard,.page-reading #medicalNotice,.page-reading .dl-box,.page-reading .result-head,.page-reading #transitionsCard,.page-reading #recentCard,.page-reading .legal-strip,.page-reading .vip-cta,.page-reading .result-legal{display:none!important}
+  .page-reading #resultCard{padding:0!important;border:1.6px solid #C8A24A!important;border-top:4px solid #C8A24A!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}
+  .page-reading .band{padding:0!important}
+  .page-reading .band> .wrap{padding:0!important;max-width:none!important}
+  .page-reading #result{margin-top:0!important}
+  .page-reading .pillars{gap:6px!important}
+  .page-reading .pillar,.page-reading .mini-stat,.page-reading .score-item,.page-reading .el-bar,.page-reading .el-bar>i,.page-reading .sbar,.page-reading .sbar>i,.page-reading .tg-chips li,.page-reading .summary-line,.page-reading .money-preview,.page-reading .note-box,.page-reading .safety-box,.page-reading .money-guide-card,table.tbl th{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  .page-reading .pillar{break-inside:avoid}
+  .page-reading .report .kv,.page-reading .money-preview .kv,.page-reading .money-guide-card .kv{break-inside:avoid}
+  .print-head{display:flex!important;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px 10px;border-bottom:2px solid #C8A24A;background:#0F1B2D!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .print-head .ph-brand{display:flex;align-items:center;gap:10px}
+  .print-head .ph-seal{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:2px solid #e3c77c;color:#e3c77c;font-family:var(--serif);font-size:20px;font-weight:700;line-height:1}
+  .print-head .ph-brand-txt strong{display:block;font-family:var(--serif);font-size:17px;letter-spacing:.02em;color:#fff}
+  .print-head .ph-brand-txt small{display:block;font-size:9.5px;color:#cfd8ea}
+  .print-head .ph-meta{text-align:right;line-height:1.4}
+  .print-head .ph-meta strong{display:block;font-size:16px;color:#e3c77c;font-family:var(--serif)}
+  .print-head .ph-meta small{display:block;font-size:10px;color:#dfe6f3}
+  .print-foot{display:block!important;margin-top:14px;padding:10px 14px 12px;border-top:2px solid #C8A24A;background:#faf6ee!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:9.5px;line-height:1.55;color:#3f4656;break-inside:avoid}
+  .print-foot p{margin:0 0 3px}
+  .print-foot .pf-biz{color:#6b5a2a}
+  .print-foot .pf-copy{color:#8a6d1f;font-weight:800;margin:0}
+  .print-head+p,.page-reading #summaryLine{margin-top:12px!important}
+  .page-reading .report{font-size:11.5pt;line-height:1.62;color:#1c2433}
+  .page-reading .report h4{font-size:13pt;margin:14px 0 5px}
+  .page-reading .report p,.page-reading .report li{font-size:11pt;line-height:1.62}
+  .page-reading .report .kv{font-size:10.5pt}
+  .page-reading .report .table-wrap{overflow:visible!important}
+  .page-reading .report table.tbl{min-width:0!important;width:100%!important;font-size:9.5pt}
+  .page-reading .report table.tbl th,.page-reading .report table.tbl td{padding:5px 7px}
+  .page-reading .report table.tbl tr,.page-reading .report .daeun-flow{break-inside:avoid}
+  .page-reading .report .daeun-flow{flex-wrap:wrap;overflow:visible!important}
+  .page-reading #scoreBox .hint{display:none!important}
+  .page-reading .el-bar-row{grid-template-columns:62px 1fr 86px!important;font-size:8.5pt}
+  .page-reading .el-bar-row>span:last-child{white-space:nowrap}
+  .page-reading .tg-chips li{font-size:8pt;padding:2px 8px}
+  .page-reading .mini-stat strong{font-size:9pt}
+  .page-reading .locked .paywall{display:none!important}
+  .page-reading .locked:not(.is-unlocked)::after{content:'※ 상세 리포트 본문은 결제 완료(열람 승인) 후 결과지 PDF·사진으로 받아 보실 수 있습니다.';display:block;padding:10px 14px;border:1px dashed #C8A24A;border-radius:10px;font-size:9.5pt;color:#6b5a2a;background:#fffaf0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page-reading .money-preview h4{font-size:12.5pt}
+  .page-reading .money-preview .mp-legal{margin-top:6px;font-size:9pt}
+  .page-reading .print-seal{right:8mm;bottom:7mm;font-size:7.5pt}
+  .page-reading .print-seal .ps-badge{width:16mm;height:16mm}
+  .page-reading .print-watermark{width:min(52vw,400px)}
   .print-watermark{display:block!important;position:fixed;left:50%;top:50%;width:min(58vw,440px);transform:translate(-50%,-50%);opacity:.075;z-index:0;pointer-events:none;color:#0F1B2D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .print-seal{display:flex!important;position:fixed;right:9mm;bottom:9mm;align-items:center;gap:2.4mm;z-index:9999;color:#B82924;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:var(--font);font-weight:800;font-size:8.5pt;line-height:1.32}
   .print-seal .ps-badge{display:block;width:19mm;height:19mm;color:#B82924;flex:0 0 auto}
@@ -465,7 +509,22 @@ table.tbl td.num{white-space:nowrap}
   .report h4{break-after:avoid}
   .talisman-stage canvas{max-width:340px}
 }
+
+/* ───── 결과지 받기 상자 · 인쇄 전용 머리말/꼬리말 (2026-12-29) ───── */
+.print-head,.print-foot{display:none}
+.dl-box{margin-top:16px;border:1.5px solid var(--gold);border-radius:16px;padding:16px 18px;background:linear-gradient(180deg,#fffaf0,#fffdf8);box-shadow:var(--shadow-sm)}
+.dl-box .dl-head h4{font-family:var(--serif);font-size:19px;color:var(--navy);margin:0 0 4px}
+.dl-box .dl-sub{margin:0 0 12px;font-size:13px;line-height:1.6;color:var(--ink-2)}
+.dl-box .dl-btns{display:flex;flex-wrap:wrap;gap:8px}
+.dl-box .dl-btns .btn{flex:1 1 220px}
+.dl-box .dl-lock{margin:10px 0 0;font-size:12.5px;font-weight:700;color:var(--gold-deep)}
+.dl-box .dl-lock.is-on{color:var(--green)}
+.dl-box .btn.is-locked,.dl-box .btn:disabled{opacity:.48;filter:grayscale(.55);cursor:not-allowed;box-shadow:none}
+.dl-box.is-locked{border-style:dashed}
+@media (max-width:560px){.dl-box .dl-btns .btn{flex:1 1 100%}}
+@media print{.page-reading .dl-box{display:none!important}}
 @media (prefers-reduced-motion:reduce){.m-spin-slow,.m-spin-rev{animation:none!important}}
+
 
 
 /* ───── 타로 페이지 (2026-12-27) ───── */

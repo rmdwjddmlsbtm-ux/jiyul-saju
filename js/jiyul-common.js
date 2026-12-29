@@ -538,11 +538,21 @@
 
 
   /* 인쇄: 스크롤 위치에 따라 고정 낙관 위치가 밀리는 브라우저 인쇄 특성 방지 — 항상 맨 위로 올린 뒤 인쇄 */
+  J.stampNow = function (d) {
+    d = d || new Date();
+    return d.getFullYear() + '-' + J.pad2(d.getMonth() + 1) + '-' + J.pad2(d.getDate()) + ' ' + J.pad2(d.getHours()) + ':' + J.pad2(d.getMinutes());
+  };
+  J.fillPrintDate = function () {
+    var el = document.getElementById('printDate');
+    if (el) el.textContent = J.stampNow() + ' 출력';
+  };
   J.printPage = function () {
     try { window.scrollTo(0, 0); } catch (e) {}
+    J.fillPrintDate();
     setTimeout(function () { window.print(); }, 60);
   };
-  try { window.addEventListener('beforeprint', function () { window.scrollTo(0, 0); }); } catch (e) {}
+  try { window.addEventListener('beforeprint', function () { window.scrollTo(0, 0); J.fillPrintDate(); }); } catch (e) {}
+  try { window.addEventListener('load', J.fillPrintDate); } catch (e) {}
 
   J.ready = function (fn) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
